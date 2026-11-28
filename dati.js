@@ -9570,9 +9570,9 @@ window.calendarData = [
     "homeCrest": "https://crests.football-data.org/470.png",
     "awayCrest": "https://crests.football-data.org/112.png",
     "venue": "",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "TIMED",
+    "homeScore": 3,
+    "awayScore": 0,
+    "status": "FINISHED",
     "matchday": 13,
     "isTop": false
   },
@@ -9603,9 +9603,9 @@ window.calendarData = [
     "homeCrest": "https://crests.football-data.org/586.png",
     "awayCrest": "https://crests.football-data.org/110.png",
     "venue": "",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "TIMED",
+    "homeScore": 1,
+    "awayScore": 2,
+    "status": "FINISHED",
     "matchday": 13,
     "isTop": true
   },
@@ -9619,7 +9619,7 @@ window.calendarData = [
     "sport": "f1",
     "loc": "Qatar",
     "venue": "Lusail International Circuit, Lusail, Qatar",
-    "status": "SCHEDULED",
+    "status": "PAST",
     "isTop": false
   },
   {
@@ -9636,9 +9636,9 @@ window.calendarData = [
     "homeCrest": "https://crests.football-data.org/108.png",
     "awayCrest": "https://crests.football-data.org/107.png",
     "venue": "",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "TIMED",
+    "homeScore": 4,
+    "awayScore": 0,
+    "status": "FINISHED",
     "matchday": 13,
     "isTop": false
   },
@@ -18493,15 +18493,26 @@ window.standingsData = {
       "pos": 1,
       "name": "Lazio",
       "crest": "https://crests.football-data.org/110.png",
-      "played": 12,
-      "won": 10,
+      "played": 13,
+      "won": 11,
       "draw": 2,
       "lost": 0,
+      "points": 35,
+      "diff": 20
+    },
+    {
+      "pos": 2,
+      "name": "Inter",
+      "crest": "https://crests.football-data.org/108.png",
+      "played": 13,
+      "won": 10,
+      "draw": 2,
+      "lost": 1,
       "points": 32,
       "diff": 19
     },
     {
-      "pos": 2,
+      "pos": 3,
       "name": "Roma",
       "crest": "https://crests.football-data.org/100.png",
       "played": 12,
@@ -18510,17 +18521,6 @@ window.standingsData = {
       "lost": 0,
       "points": 30,
       "diff": 25
-    },
-    {
-      "pos": 3,
-      "name": "Inter",
-      "crest": "https://crests.football-data.org/108.png",
-      "played": 12,
-      "won": 9,
-      "draw": 2,
-      "lost": 1,
-      "points": 29,
-      "diff": 15
     },
     {
       "pos": 4,
@@ -18592,12 +18592,12 @@ window.standingsData = {
       "pos": 10,
       "name": "Genoa",
       "crest": "https://crests.football-data.org/107.png",
-      "played": 12,
+      "played": 13,
       "won": 5,
       "draw": 1,
-      "lost": 6,
+      "lost": 7,
       "points": 16,
-      "diff": -3
+      "diff": -7
     },
     {
       "pos": 11,
@@ -18625,12 +18625,12 @@ window.standingsData = {
       "pos": 13,
       "name": "Torino",
       "crest": "https://crests.football-data.org/586.png",
-      "played": 12,
+      "played": 13,
       "won": 4,
       "draw": 2,
-      "lost": 6,
+      "lost": 7,
       "points": 14,
-      "diff": -3
+      "diff": -4
     },
     {
       "pos": 14,
@@ -20414,60 +20414,60 @@ window.standingsData = {
 
 window.calendarMeta = {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-28T16:56:55.274552+00:00",
+  "generatedAt": "2026-11-28T23:44:15.737703+00:00",
   "timezone": "Europe/Rome",
   "footballSeason": "2026/27",
   "sources": {
     "seriea": {
       "status": "ok",
-      "updatedAt": "2026-11-28T16:56:55.274552+00:00"
+      "updatedAt": "2026-11-28T23:44:15.737703+00:00"
     },
     "champions": {
       "status": "ok",
-      "updatedAt": "2026-11-28T16:56:55.274552+00:00"
+      "updatedAt": "2026-11-28T23:44:15.737703+00:00"
     },
     "nfl": {
       "status": "ok",
-      "updatedAt": "2026-11-28T16:56:55.274552+00:00",
+      "updatedAt": "2026-11-28T23:44:15.737703+00:00",
       "season": 2026
     },
     "f1": {
       "status": "ok",
-      "updatedAt": "2026-11-28T16:56:55.274552+00:00"
+      "updatedAt": "2026-11-28T23:44:15.737703+00:00"
     },
     "nazionale": {
       "status": "ok",
-      "updatedAt": "2026-11-28T16:56:55.274552+00:00"
+      "updatedAt": "2026-11-28T23:44:15.737703+00:00"
     },
     "coppa": {
       "status": "ok",
-      "updatedAt": "2026-11-28T16:56:55.274552+00:00"
+      "updatedAt": "2026-11-28T23:44:15.737703+00:00"
     },
     "supercoppa": {
       "status": "ok",
-      "updatedAt": "2026-11-28T16:56:55.274552+00:00"
+      "updatedAt": "2026-11-28T23:44:15.737703+00:00"
     },
     "standings_seriea": {
       "status": "ok",
-      "updatedAt": "2026-11-28T16:56:55.274552+00:00"
+      "updatedAt": "2026-11-28T23:44:15.737703+00:00"
     },
     "standings_champions": {
       "status": "ok",
-      "updatedAt": "2026-11-28T16:56:55.274552+00:00"
+      "updatedAt": "2026-11-28T23:44:15.737703+00:00"
     },
     "standings_f1_drivers": {
       "status": "ok",
-      "updatedAt": "2026-11-28T16:56:55.274552+00:00",
+      "updatedAt": "2026-11-28T23:44:15.737703+00:00",
       "season": 2026
     },
     "standings_f1_constructors": {
       "status": "ok",
-      "updatedAt": "2026-11-28T16:56:55.274552+00:00",
+      "updatedAt": "2026-11-28T23:44:15.737703+00:00",
       "season": 2026
     },
     "standings_nfl": {
       "status": "ok",
-      "updatedAt": "2026-11-28T16:56:55.274552+00:00",
+      "updatedAt": "2026-11-28T23:44:15.737703+00:00",
       "season": 2026
     }
   },
