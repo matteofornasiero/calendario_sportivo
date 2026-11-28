@@ -9586,7 +9586,7 @@ window.calendarData = [
     "sport": "f1",
     "loc": "Qatar",
     "venue": "Lusail International Circuit, Lusail, Qatar",
-    "status": "SCHEDULED",
+    "status": "PAST",
     "isTop": false
   },
   {
@@ -18546,6 +18546,17 @@ window.standingsData = {
     },
     {
       "pos": 6,
+      "name": "Frosinone",
+      "crest": "https://crests.football-data.org/470.png",
+      "played": 13,
+      "won": 7,
+      "draw": 2,
+      "lost": 4,
+      "points": 23,
+      "diff": 8
+    },
+    {
+      "pos": 7,
       "name": "Juventus",
       "crest": "https://crests.football-data.org/109.png",
       "played": 12,
@@ -18554,17 +18565,6 @@ window.standingsData = {
       "lost": 3,
       "points": 21,
       "diff": 7
-    },
-    {
-      "pos": 7,
-      "name": "Frosinone",
-      "crest": "https://crests.football-data.org/470.png",
-      "played": 12,
-      "won": 6,
-      "draw": 2,
-      "lost": 4,
-      "points": 20,
-      "diff": 5
     },
     {
       "pos": 8,
@@ -18667,23 +18667,23 @@ window.standingsData = {
     },
     {
       "pos": 17,
-      "name": "Parma",
-      "crest": "https://crests.football-data.org/112.png",
-      "played": 12,
-      "won": 2,
-      "draw": 2,
-      "lost": 8,
-      "points": 8,
-      "diff": -12
-    },
-    {
-      "pos": 18,
       "name": "Sassuolo",
       "crest": "https://crests.football-data.org/471.png",
       "played": 12,
       "won": 2,
       "draw": 2,
       "lost": 8,
+      "points": 8,
+      "diff": -15
+    },
+    {
+      "pos": 18,
+      "name": "Parma",
+      "crest": "https://crests.football-data.org/112.png",
+      "played": 13,
+      "won": 2,
+      "draw": 2,
+      "lost": 9,
       "points": 8,
       "diff": -15
     },
@@ -20414,60 +20414,60 @@ window.standingsData = {
 
 window.calendarMeta = {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-28T07:59:22.125597+00:00",
+  "generatedAt": "2026-11-28T16:56:55.274552+00:00",
   "timezone": "Europe/Rome",
   "footballSeason": "2026/27",
   "sources": {
     "seriea": {
       "status": "ok",
-      "updatedAt": "2026-11-28T07:59:22.125597+00:00"
+      "updatedAt": "2026-11-28T16:56:55.274552+00:00"
     },
     "champions": {
       "status": "ok",
-      "updatedAt": "2026-11-28T07:59:22.125597+00:00"
+      "updatedAt": "2026-11-28T16:56:55.274552+00:00"
     },
     "nfl": {
       "status": "ok",
-      "updatedAt": "2026-11-28T07:59:22.125597+00:00",
+      "updatedAt": "2026-11-28T16:56:55.274552+00:00",
       "season": 2026
     },
     "f1": {
       "status": "ok",
-      "updatedAt": "2026-11-28T07:59:22.125597+00:00"
+      "updatedAt": "2026-11-28T16:56:55.274552+00:00"
     },
     "nazionale": {
       "status": "ok",
-      "updatedAt": "2026-11-28T07:59:22.125597+00:00"
+      "updatedAt": "2026-11-28T16:56:55.274552+00:00"
     },
     "coppa": {
       "status": "ok",
-      "updatedAt": "2026-11-28T07:59:22.125597+00:00"
+      "updatedAt": "2026-11-28T16:56:55.274552+00:00"
     },
     "supercoppa": {
       "status": "ok",
-      "updatedAt": "2026-11-28T07:59:22.125597+00:00"
+      "updatedAt": "2026-11-28T16:56:55.274552+00:00"
     },
     "standings_seriea": {
       "status": "ok",
-      "updatedAt": "2026-11-28T07:59:22.125597+00:00"
+      "updatedAt": "2026-11-28T16:56:55.274552+00:00"
     },
     "standings_champions": {
       "status": "ok",
-      "updatedAt": "2026-11-28T07:59:22.125597+00:00"
+      "updatedAt": "2026-11-28T16:56:55.274552+00:00"
     },
     "standings_f1_drivers": {
       "status": "ok",
-      "updatedAt": "2026-11-28T07:59:22.125597+00:00",
+      "updatedAt": "2026-11-28T16:56:55.274552+00:00",
       "season": 2026
     },
     "standings_f1_constructors": {
       "status": "ok",
-      "updatedAt": "2026-11-28T07:59:22.125597+00:00",
+      "updatedAt": "2026-11-28T16:56:55.274552+00:00",
       "season": 2026
     },
     "standings_nfl": {
       "status": "ok",
-      "updatedAt": "2026-11-28T07:59:22.125597+00:00",
+      "updatedAt": "2026-11-28T16:56:55.274552+00:00",
       "season": 2026
     }
   },
