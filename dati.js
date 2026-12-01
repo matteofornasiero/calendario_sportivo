@@ -9979,9 +9979,9 @@ window.calendarData = [
     "homeCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
     "awayCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
     "venue": "Raymond James Stadium, Tampa",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "IN_PLAY",
+    "homeScore": "20",
+    "awayScore": "38",
+    "status": "FINISHED",
     "isTop": false
   },
   {
@@ -9998,9 +9998,9 @@ window.calendarData = [
     "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
     "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
     "venue": "San Siro, Milano",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "SCHEDULED",
+    "homeScore": "1",
+    "awayScore": "0",
+    "status": "FINISHED",
     "isTop": false
   },
   {
@@ -11191,6 +11191,25 @@ window.calendarData = [
     "time": "19:00",
     "timeConfirmed": true,
     "startUtc": "2026-12-13T18:00:00+00:00",
+    "id": "espn-nfl-401873119",
+    "title": "KC @ CIN",
+    "sport": "nfl",
+    "loc": "Week 14",
+    "home": "Cincinnati Bengals",
+    "away": "Kansas City Chiefs",
+    "homeCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
+    "awayCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
+    "venue": "Paycor Stadium, Cincinnati",
+    "homeScore": null,
+    "awayScore": null,
+    "status": "SCHEDULED",
+    "isTop": false
+  },
+  {
+    "date": "2026-12-13",
+    "time": "19:00",
+    "timeConfirmed": true,
+    "startUtc": "2026-12-13T18:00:00+00:00",
     "id": "espn-nfl-401873115",
     "title": "NO @ CAR",
     "sport": "nfl",
@@ -11277,25 +11296,6 @@ window.calendarData = [
     "homeCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png",
     "awayCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
     "venue": "Allegiant Stadium, Las Vegas",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "SCHEDULED",
-    "isTop": false
-  },
-  {
-    "date": "2026-12-13",
-    "time": "22:25",
-    "timeConfirmed": true,
-    "startUtc": "2026-12-13T21:25:00+00:00",
-    "id": "espn-nfl-401873119",
-    "title": "KC @ CIN",
-    "sport": "nfl",
-    "loc": "Week 14",
-    "home": "Cincinnati Bengals",
-    "away": "Kansas City Chiefs",
-    "homeCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
-    "awayCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
-    "venue": "Paycor Stadium, Cincinnati",
     "homeScore": null,
     "awayScore": null,
     "status": "SCHEDULED",
@@ -15100,6 +15100,25 @@ window.calendarData = [
     "time": "",
     "timeConfirmed": false,
     "startUtc": null,
+    "id": "espn-seriea-401912498",
+    "title": "Internazionale - TBD Away",
+    "sport": "seriea",
+    "loc": "Coppa Italia",
+    "home": "Internazionale",
+    "away": "TBD Away",
+    "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+    "awayCrest": "",
+    "venue": "",
+    "homeScore": null,
+    "awayScore": null,
+    "status": "SCHEDULED",
+    "isTop": false
+  },
+  {
+    "date": "2027-02-03",
+    "time": "",
+    "timeConfirmed": false,
+    "startUtc": null,
     "id": "espn-seriea-401912254",
     "title": "TBD Home - TBD Away",
     "sport": "seriea",
@@ -15120,25 +15139,6 @@ window.calendarData = [
     "timeConfirmed": false,
     "startUtc": null,
     "id": "espn-seriea-401912259",
-    "title": "TBD Home - TBD Away",
-    "sport": "seriea",
-    "loc": "Coppa Italia",
-    "home": "TBD Home",
-    "away": "TBD Away",
-    "homeCrest": "",
-    "awayCrest": "",
-    "venue": "",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "SCHEDULED",
-    "isTop": false
-  },
-  {
-    "date": "2027-02-03",
-    "time": "",
-    "timeConfirmed": false,
-    "startUtc": null,
-    "id": "espn-seriea-401912498",
     "title": "TBD Home - TBD Away",
     "sport": "seriea",
     "loc": "Coppa Italia",
@@ -19694,11 +19694,11 @@ window.standingsData = {
         {
           "name": "Carolina Panthers",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png",
-          "wins": 5,
+          "wins": 6,
           "losses": 5,
           "ties": 0,
-          "pct": ".500",
-          "diff": -15,
+          "pct": ".545",
+          "diff": 3,
           "seed": 4,
           "div": "NFC South",
           "conf": "NFC",
@@ -19708,10 +19708,10 @@ window.standingsData = {
           "name": "Tampa Bay Buccaneers",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/tb.png",
           "wins": 3,
-          "losses": 7,
+          "losses": 8,
           "ties": 0,
-          "pct": ".300",
-          "diff": 14,
+          "pct": ".273",
+          "diff": -4,
           "seed": 13,
           "div": "NFC South",
           "conf": "NFC",
@@ -20053,11 +20053,11 @@ window.standingsData = {
         {
           "name": "Carolina Panthers",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png",
-          "wins": 5,
+          "wins": 6,
           "losses": 5,
           "ties": 0,
-          "pct": ".500",
-          "diff": -15,
+          "pct": ".545",
+          "diff": 3,
           "seed": 4,
           "div": "NFC South",
           "conf": "NFC",
@@ -20171,10 +20171,10 @@ window.standingsData = {
           "name": "Tampa Bay Buccaneers",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/tb.png",
           "wins": 3,
-          "losses": 7,
+          "losses": 8,
           "ties": 0,
-          "pct": ".300",
-          "diff": 14,
+          "pct": ".273",
+          "diff": -4,
           "seed": 13,
           "div": "NFC South",
           "conf": "NFC",
@@ -20358,11 +20358,11 @@ window.standingsData = {
         {
           "name": "Carolina Panthers",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png",
-          "wins": 5,
+          "wins": 6,
           "losses": 5,
           "ties": 0,
-          "pct": ".500",
-          "diff": -15,
+          "pct": ".545",
+          "diff": 3,
           "seed": 4,
           "div": "NFC South",
           "conf": "NFC",
@@ -20414,60 +20414,60 @@ window.standingsData = {
 
 window.calendarMeta = {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-01T02:28:27.049288+00:00",
+  "generatedAt": "2026-12-01T22:47:22.249990+00:00",
   "timezone": "Europe/Rome",
   "footballSeason": "2026/27",
   "sources": {
     "seriea": {
       "status": "ok",
-      "updatedAt": "2026-12-01T02:28:27.049288+00:00"
+      "updatedAt": "2026-12-01T22:47:22.249990+00:00"
     },
     "champions": {
       "status": "ok",
-      "updatedAt": "2026-12-01T02:28:27.049288+00:00"
+      "updatedAt": "2026-12-01T22:47:22.249990+00:00"
     },
     "nfl": {
       "status": "ok",
-      "updatedAt": "2026-12-01T02:28:27.049288+00:00",
+      "updatedAt": "2026-12-01T22:47:22.249990+00:00",
       "season": 2026
     },
     "f1": {
       "status": "ok",
-      "updatedAt": "2026-12-01T02:28:27.049288+00:00"
+      "updatedAt": "2026-12-01T22:47:22.249990+00:00"
     },
     "nazionale": {
       "status": "ok",
-      "updatedAt": "2026-12-01T02:28:27.049288+00:00"
+      "updatedAt": "2026-12-01T22:47:22.249990+00:00"
     },
     "coppa": {
       "status": "ok",
-      "updatedAt": "2026-12-01T02:28:27.049288+00:00"
+      "updatedAt": "2026-12-01T22:47:22.249990+00:00"
     },
     "supercoppa": {
       "status": "ok",
-      "updatedAt": "2026-12-01T02:28:27.049288+00:00"
+      "updatedAt": "2026-12-01T22:47:22.249990+00:00"
     },
     "standings_seriea": {
       "status": "ok",
-      "updatedAt": "2026-12-01T02:28:27.049288+00:00"
+      "updatedAt": "2026-12-01T22:47:22.249990+00:00"
     },
     "standings_champions": {
       "status": "ok",
-      "updatedAt": "2026-12-01T02:28:27.049288+00:00"
+      "updatedAt": "2026-12-01T22:47:22.249990+00:00"
     },
     "standings_f1_drivers": {
       "status": "ok",
-      "updatedAt": "2026-12-01T02:28:27.049288+00:00",
+      "updatedAt": "2026-12-01T22:47:22.249990+00:00",
       "season": 2026
     },
     "standings_f1_constructors": {
       "status": "ok",
-      "updatedAt": "2026-12-01T02:28:27.049288+00:00",
+      "updatedAt": "2026-12-01T22:47:22.249990+00:00",
       "season": 2026
     },
     "standings_nfl": {
       "status": "ok",
-      "updatedAt": "2026-12-01T02:28:27.049288+00:00",
+      "updatedAt": "2026-12-01T22:47:22.249990+00:00",
       "season": 2026
     }
   },
