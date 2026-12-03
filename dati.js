@@ -10017,9 +10017,9 @@ window.calendarData = [
     "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
     "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/4050.png",
     "venue": "Giuseppe Sinigaglia, Como",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "IN_PLAY",
+    "homeScore": "0",
+    "awayScore": "2",
+    "status": "FINISHED",
     "isTop": false
   },
   {
@@ -10038,7 +10038,7 @@ window.calendarData = [
     "venue": "Allianz Stadium, Torino",
     "homeScore": null,
     "awayScore": null,
-    "status": "SCHEDULED",
+    "status": "IN_PLAY",
     "isTop": false
   },
   {
@@ -15119,6 +15119,25 @@ window.calendarData = [
     "time": "",
     "timeConfirmed": false,
     "startUtc": null,
+    "id": "espn-seriea-401912499",
+    "title": "TBD Home - Cremonese",
+    "sport": "seriea",
+    "loc": "Coppa Italia",
+    "home": "TBD Home",
+    "away": "Cremonese",
+    "homeCrest": "",
+    "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/4050.png",
+    "venue": "",
+    "homeScore": null,
+    "awayScore": null,
+    "status": "SCHEDULED",
+    "isTop": false
+  },
+  {
+    "date": "2027-02-03",
+    "time": "",
+    "timeConfirmed": false,
+    "startUtc": null,
     "id": "espn-seriea-401912254",
     "title": "TBD Home - TBD Away",
     "sport": "seriea",
@@ -15139,25 +15158,6 @@ window.calendarData = [
     "timeConfirmed": false,
     "startUtc": null,
     "id": "espn-seriea-401912259",
-    "title": "TBD Home - TBD Away",
-    "sport": "seriea",
-    "loc": "Coppa Italia",
-    "home": "TBD Home",
-    "away": "TBD Away",
-    "homeCrest": "",
-    "awayCrest": "",
-    "venue": "",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "SCHEDULED",
-    "isTop": false
-  },
-  {
-    "date": "2027-02-03",
-    "time": "",
-    "timeConfirmed": false,
-    "startUtc": null,
-    "id": "espn-seriea-401912499",
     "title": "TBD Home - TBD Away",
     "sport": "seriea",
     "loc": "Coppa Italia",
@@ -20414,60 +20414,60 @@ window.standingsData = {
 
 window.calendarMeta = {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-02T21:41:49.872000+00:00",
+  "generatedAt": "2026-12-03T21:35:56.496927+00:00",
   "timezone": "Europe/Rome",
   "footballSeason": "2026/27",
   "sources": {
     "seriea": {
       "status": "ok",
-      "updatedAt": "2026-12-02T21:41:49.872000+00:00"
+      "updatedAt": "2026-12-03T21:35:56.496927+00:00"
     },
     "champions": {
       "status": "ok",
-      "updatedAt": "2026-12-02T21:41:49.872000+00:00"
+      "updatedAt": "2026-12-03T21:35:56.496927+00:00"
     },
     "nfl": {
       "status": "ok",
-      "updatedAt": "2026-12-02T21:41:49.872000+00:00",
+      "updatedAt": "2026-12-03T21:35:56.496927+00:00",
       "season": 2026
     },
     "f1": {
       "status": "ok",
-      "updatedAt": "2026-12-02T21:41:49.872000+00:00"
+      "updatedAt": "2026-12-03T21:35:56.496927+00:00"
     },
     "nazionale": {
       "status": "ok",
-      "updatedAt": "2026-12-02T21:41:49.872000+00:00"
+      "updatedAt": "2026-12-03T21:35:56.496927+00:00"
     },
     "coppa": {
       "status": "ok",
-      "updatedAt": "2026-12-02T21:41:49.872000+00:00"
+      "updatedAt": "2026-12-03T21:35:56.496927+00:00"
     },
     "supercoppa": {
       "status": "ok",
-      "updatedAt": "2026-12-02T21:41:49.872000+00:00"
+      "updatedAt": "2026-12-03T21:35:56.496927+00:00"
     },
     "standings_seriea": {
       "status": "ok",
-      "updatedAt": "2026-12-02T21:41:49.872000+00:00"
+      "updatedAt": "2026-12-03T21:35:56.496927+00:00"
     },
     "standings_champions": {
       "status": "ok",
-      "updatedAt": "2026-12-02T21:41:49.872000+00:00"
+      "updatedAt": "2026-12-03T21:35:56.496927+00:00"
     },
     "standings_f1_drivers": {
       "status": "ok",
-      "updatedAt": "2026-12-02T21:41:49.872000+00:00",
+      "updatedAt": "2026-12-03T21:35:56.496927+00:00",
       "season": 2026
     },
     "standings_f1_constructors": {
       "status": "ok",
-      "updatedAt": "2026-12-02T21:41:49.872000+00:00",
+      "updatedAt": "2026-12-03T21:35:56.496927+00:00",
       "season": 2026
     },
     "standings_nfl": {
       "status": "ok",
-      "updatedAt": "2026-12-02T21:41:49.872000+00:00",
+      "updatedAt": "2026-12-03T21:35:56.496927+00:00",
       "season": 2026
     }
   },
