@@ -10036,9 +10036,9 @@ window.calendarData = [
     "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
     "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
     "venue": "Allianz Stadium, Torino",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "IN_PLAY",
+    "homeScore": "2",
+    "awayScore": "1",
+    "status": "FINISHED",
     "isTop": false
   },
   {
@@ -10055,9 +10055,9 @@ window.calendarData = [
     "homeCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
     "awayCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
     "venue": "SoFi Stadium, Inglewood",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "SCHEDULED",
+    "homeScore": "10",
+    "awayScore": "17",
+    "status": "FINISHED",
     "isTop": false
   },
   {
@@ -10070,7 +10070,7 @@ window.calendarData = [
     "sport": "f1",
     "loc": "UAE",
     "venue": "Yas Marina Circuit, Abu Dhabi, UAE",
-    "status": "SCHEDULED",
+    "status": "PAST",
     "isTop": false
   },
   {
@@ -15138,14 +15138,14 @@ window.calendarData = [
     "time": "",
     "timeConfirmed": false,
     "startUtc": null,
-    "id": "espn-seriea-401912254",
-    "title": "TBD Home - TBD Away",
+    "id": "espn-seriea-401912259",
+    "title": "TBD Home - Juventus",
     "sport": "seriea",
     "loc": "Coppa Italia",
     "home": "TBD Home",
-    "away": "TBD Away",
+    "away": "Juventus",
     "homeCrest": "",
-    "awayCrest": "",
+    "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
     "venue": "",
     "homeScore": null,
     "awayScore": null,
@@ -15157,7 +15157,7 @@ window.calendarData = [
     "time": "",
     "timeConfirmed": false,
     "startUtc": null,
-    "id": "espn-seriea-401912259",
+    "id": "espn-seriea-401912254",
     "title": "TBD Home - TBD Away",
     "sport": "seriea",
     "loc": "Coppa Italia",
@@ -19429,7 +19429,7 @@ window.standingsData = {
           "ties": 0,
           "pct": ".727",
           "diff": 93,
-          "seed": 3,
+          "seed": 4,
           "div": "AFC North",
           "conf": "AFC",
           "pos": 1
@@ -19483,7 +19483,7 @@ window.standingsData = {
           "ties": 0,
           "pct": ".727",
           "diff": 137,
-          "seed": 2,
+          "seed": 3,
           "div": "AFC South",
           "conf": "AFC",
           "pos": 1
@@ -19530,6 +19530,19 @@ window.standingsData = {
       ],
       "AFC West": [
         {
+          "name": "Kansas City Chiefs",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
+          "wins": 9,
+          "losses": 3,
+          "ties": 0,
+          "pct": ".750",
+          "diff": 112,
+          "seed": 2,
+          "div": "AFC West",
+          "conf": "AFC",
+          "pos": 1
+        },
+        {
           "name": "Denver Broncos",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png",
           "wins": 8,
@@ -19537,19 +19550,6 @@ window.standingsData = {
           "ties": 0,
           "pct": ".727",
           "diff": 4,
-          "seed": 4,
-          "div": "AFC West",
-          "conf": "AFC",
-          "pos": 1
-        },
-        {
-          "name": "Kansas City Chiefs",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
-          "wins": 8,
-          "losses": 3,
-          "ties": 0,
-          "pct": ".727",
-          "diff": 105,
           "seed": 5,
           "div": "AFC West",
           "conf": "AFC",
@@ -19762,10 +19762,10 @@ window.standingsData = {
           "name": "Los Angeles Rams",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
           "wins": 7,
-          "losses": 4,
+          "losses": 5,
           "ties": 0,
-          "pct": ".636",
-          "diff": 74,
+          "pct": ".583",
+          "diff": 67,
           "seed": 7,
           "div": "NFC West",
           "conf": "NFC",
@@ -19815,6 +19815,19 @@ window.standingsData = {
           "pos": 1
         },
         {
+          "name": "Kansas City Chiefs",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
+          "wins": 9,
+          "losses": 3,
+          "ties": 0,
+          "pct": ".750",
+          "diff": 112,
+          "seed": 2,
+          "div": "AFC West",
+          "conf": "AFC",
+          "pos": 1
+        },
+        {
           "name": "Jacksonville Jaguars",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
           "wins": 8,
@@ -19822,7 +19835,7 @@ window.standingsData = {
           "ties": 0,
           "pct": ".727",
           "diff": 137,
-          "seed": 2,
+          "seed": 3,
           "div": "AFC South",
           "conf": "AFC",
           "pos": 1
@@ -19835,7 +19848,7 @@ window.standingsData = {
           "ties": 0,
           "pct": ".727",
           "diff": 93,
-          "seed": 3,
+          "seed": 4,
           "div": "AFC North",
           "conf": "AFC",
           "pos": 1
@@ -19848,19 +19861,6 @@ window.standingsData = {
           "ties": 0,
           "pct": ".727",
           "diff": 4,
-          "seed": 4,
-          "div": "AFC West",
-          "conf": "AFC",
-          "pos": 1
-        },
-        {
-          "name": "Kansas City Chiefs",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
-          "wins": 8,
-          "losses": 3,
-          "ties": 0,
-          "pct": ".727",
-          "diff": 105,
           "seed": 5,
           "div": "AFC West",
           "conf": "AFC",
@@ -20093,10 +20093,10 @@ window.standingsData = {
           "name": "Los Angeles Rams",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
           "wins": 7,
-          "losses": 4,
+          "losses": 5,
           "ties": 0,
-          "pct": ".636",
-          "diff": 74,
+          "pct": ".583",
+          "diff": 67,
           "seed": 7,
           "div": "NFC West",
           "conf": "NFC",
@@ -20237,6 +20237,19 @@ window.standingsData = {
           "pos": 1
         },
         {
+          "name": "Kansas City Chiefs",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
+          "wins": 9,
+          "losses": 3,
+          "ties": 0,
+          "pct": ".750",
+          "diff": 112,
+          "seed": 2,
+          "div": "AFC West",
+          "conf": "AFC",
+          "pos": 1
+        },
+        {
           "name": "Jacksonville Jaguars",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
           "wins": 8,
@@ -20244,7 +20257,7 @@ window.standingsData = {
           "ties": 0,
           "pct": ".727",
           "diff": 137,
-          "seed": 2,
+          "seed": 3,
           "div": "AFC South",
           "conf": "AFC",
           "pos": 1
@@ -20257,7 +20270,7 @@ window.standingsData = {
           "ties": 0,
           "pct": ".727",
           "diff": 93,
-          "seed": 3,
+          "seed": 4,
           "div": "AFC North",
           "conf": "AFC",
           "pos": 1
@@ -20270,19 +20283,6 @@ window.standingsData = {
           "ties": 0,
           "pct": ".727",
           "diff": 4,
-          "seed": 4,
-          "div": "AFC West",
-          "conf": "AFC",
-          "pos": 1
-        },
-        {
-          "name": "Kansas City Chiefs",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
-          "wins": 8,
-          "losses": 3,
-          "ties": 0,
-          "pct": ".727",
-          "diff": 105,
           "seed": 5,
           "div": "AFC West",
           "conf": "AFC",
@@ -20398,10 +20398,10 @@ window.standingsData = {
           "name": "Los Angeles Rams",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
           "wins": 7,
-          "losses": 4,
+          "losses": 5,
           "ties": 0,
-          "pct": ".636",
-          "diff": 74,
+          "pct": ".583",
+          "diff": 67,
           "seed": 7,
           "div": "NFC West",
           "conf": "NFC",
@@ -20414,60 +20414,60 @@ window.standingsData = {
 
 window.calendarMeta = {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-03T21:35:56.496927+00:00",
+  "generatedAt": "2026-12-04T11:05:46.655957+00:00",
   "timezone": "Europe/Rome",
   "footballSeason": "2026/27",
   "sources": {
     "seriea": {
       "status": "ok",
-      "updatedAt": "2026-12-03T21:35:56.496927+00:00"
+      "updatedAt": "2026-12-04T11:05:46.655957+00:00"
     },
     "champions": {
       "status": "ok",
-      "updatedAt": "2026-12-03T21:35:56.496927+00:00"
+      "updatedAt": "2026-12-04T11:05:46.655957+00:00"
     },
     "nfl": {
       "status": "ok",
-      "updatedAt": "2026-12-03T21:35:56.496927+00:00",
+      "updatedAt": "2026-12-04T11:05:46.655957+00:00",
       "season": 2026
     },
     "f1": {
       "status": "ok",
-      "updatedAt": "2026-12-03T21:35:56.496927+00:00"
+      "updatedAt": "2026-12-04T11:05:46.655957+00:00"
     },
     "nazionale": {
       "status": "ok",
-      "updatedAt": "2026-12-03T21:35:56.496927+00:00"
+      "updatedAt": "2026-12-04T11:05:46.655957+00:00"
     },
     "coppa": {
       "status": "ok",
-      "updatedAt": "2026-12-03T21:35:56.496927+00:00"
+      "updatedAt": "2026-12-04T11:05:46.655957+00:00"
     },
     "supercoppa": {
       "status": "ok",
-      "updatedAt": "2026-12-03T21:35:56.496927+00:00"
+      "updatedAt": "2026-12-04T11:05:46.655957+00:00"
     },
     "standings_seriea": {
       "status": "ok",
-      "updatedAt": "2026-12-03T21:35:56.496927+00:00"
+      "updatedAt": "2026-12-04T11:05:46.655957+00:00"
     },
     "standings_champions": {
       "status": "ok",
-      "updatedAt": "2026-12-03T21:35:56.496927+00:00"
+      "updatedAt": "2026-12-04T11:05:46.655957+00:00"
     },
     "standings_f1_drivers": {
       "status": "ok",
-      "updatedAt": "2026-12-03T21:35:56.496927+00:00",
+      "updatedAt": "2026-12-04T11:05:46.655957+00:00",
       "season": 2026
     },
     "standings_f1_constructors": {
       "status": "ok",
-      "updatedAt": "2026-12-03T21:35:56.496927+00:00",
+      "updatedAt": "2026-12-04T11:05:46.655957+00:00",
       "season": 2026
     },
     "standings_nfl": {
       "status": "ok",
-      "updatedAt": "2026-12-03T21:35:56.496927+00:00",
+      "updatedAt": "2026-12-04T11:05:46.655957+00:00",
       "season": 2026
     }
   },

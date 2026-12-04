@@ -264,7 +264,7 @@
     {
       "name": "Juventus",
       "path": "calendari/squadra/juventus.ics",
-      "count": 39
+      "count": 40
     },
     {
       "name": "Kansas City Chiefs",
@@ -524,7 +524,7 @@
     {
       "name": "TBD Away",
       "path": "calendari/squadra/tbd-away.ics",
-      "count": 8
+      "count": 7
     },
     {
       "name": "TBD Home",
