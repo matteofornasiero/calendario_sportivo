@@ -10508,9 +10508,9 @@ window.calendarData = [
     "homeCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
     "awayCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
     "venue": "Acrisure Stadium, Pittsburgh",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "IN_PLAY",
+    "homeScore": "13",
+    "awayScore": "10",
+    "status": "FINISHED",
     "isTop": false
   },
   {
@@ -19422,6 +19422,19 @@ window.standingsData = {
       ],
       "AFC North": [
         {
+          "name": "Pittsburgh Steelers",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
+          "wins": 8,
+          "losses": 4,
+          "ties": 0,
+          "pct": ".667",
+          "diff": 38,
+          "seed": 4,
+          "div": "AFC North",
+          "conf": "AFC",
+          "pos": 1
+        },
+        {
           "name": "Cincinnati Bengals",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
           "wins": 8,
@@ -19429,19 +19442,6 @@ window.standingsData = {
           "ties": 0,
           "pct": ".667",
           "diff": 76,
-          "seed": 4,
-          "div": "AFC North",
-          "conf": "AFC",
-          "pos": 1
-        },
-        {
-          "name": "Pittsburgh Steelers",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
-          "wins": 7,
-          "losses": 4,
-          "ties": 0,
-          "pct": ".636",
-          "diff": 35,
           "seed": 6,
           "div": "AFC North",
           "conf": "AFC",
@@ -19492,10 +19492,10 @@ window.standingsData = {
           "name": "Houston Texans",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
           "wins": 5,
-          "losses": 6,
+          "losses": 7,
           "ties": 0,
-          "pct": ".455",
-          "diff": 40,
+          "pct": ".417",
+          "diff": 37,
           "seed": 9,
           "div": "AFC South",
           "conf": "AFC",
@@ -19841,13 +19841,13 @@ window.standingsData = {
           "pos": 1
         },
         {
-          "name": "Cincinnati Bengals",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
+          "name": "Pittsburgh Steelers",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
           "wins": 8,
           "losses": 4,
           "ties": 0,
           "pct": ".667",
-          "diff": 76,
+          "diff": 38,
           "seed": 4,
           "div": "AFC North",
           "conf": "AFC",
@@ -19867,13 +19867,13 @@ window.standingsData = {
           "pos": 2
         },
         {
-          "name": "Pittsburgh Steelers",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
-          "wins": 7,
+          "name": "Cincinnati Bengals",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
+          "wins": 8,
           "losses": 4,
           "ties": 0,
-          "pct": ".636",
-          "diff": 35,
+          "pct": ".667",
+          "diff": 76,
           "seed": 6,
           "div": "AFC North",
           "conf": "AFC",
@@ -19909,10 +19909,10 @@ window.standingsData = {
           "name": "Houston Texans",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
           "wins": 5,
-          "losses": 6,
+          "losses": 7,
           "ties": 0,
-          "pct": ".455",
-          "diff": 40,
+          "pct": ".417",
+          "diff": 37,
           "seed": 9,
           "div": "AFC South",
           "conf": "AFC",
@@ -20263,13 +20263,13 @@ window.standingsData = {
           "pos": 1
         },
         {
-          "name": "Cincinnati Bengals",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
+          "name": "Pittsburgh Steelers",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
           "wins": 8,
           "losses": 4,
           "ties": 0,
           "pct": ".667",
-          "diff": 76,
+          "diff": 38,
           "seed": 4,
           "div": "AFC North",
           "conf": "AFC",
@@ -20289,13 +20289,13 @@ window.standingsData = {
           "pos": 2
         },
         {
-          "name": "Pittsburgh Steelers",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
-          "wins": 7,
+          "name": "Cincinnati Bengals",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
+          "wins": 8,
           "losses": 4,
           "ties": 0,
-          "pct": ".636",
-          "diff": 35,
+          "pct": ".667",
+          "diff": 76,
           "seed": 6,
           "div": "AFC North",
           "conf": "AFC",
@@ -20414,60 +20414,60 @@ window.standingsData = {
 
 window.calendarMeta = {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-07T03:34:13.912577+00:00",
+  "generatedAt": "2026-12-07T15:37:03.939201+00:00",
   "timezone": "Europe/Rome",
   "footballSeason": "2026/27",
   "sources": {
     "seriea": {
       "status": "ok",
-      "updatedAt": "2026-12-07T03:34:13.912577+00:00"
+      "updatedAt": "2026-12-07T15:37:03.939201+00:00"
     },
     "champions": {
       "status": "ok",
-      "updatedAt": "2026-12-07T03:34:13.912577+00:00"
+      "updatedAt": "2026-12-07T15:37:03.939201+00:00"
     },
     "nfl": {
       "status": "ok",
-      "updatedAt": "2026-12-07T03:34:13.912577+00:00",
+      "updatedAt": "2026-12-07T15:37:03.939201+00:00",
       "season": 2026
     },
     "f1": {
       "status": "ok",
-      "updatedAt": "2026-12-07T03:34:13.912577+00:00"
+      "updatedAt": "2026-12-07T15:37:03.939201+00:00"
     },
     "nazionale": {
       "status": "ok",
-      "updatedAt": "2026-12-07T03:34:13.912577+00:00"
+      "updatedAt": "2026-12-07T15:37:03.939201+00:00"
     },
     "coppa": {
       "status": "ok",
-      "updatedAt": "2026-12-07T03:34:13.912577+00:00"
+      "updatedAt": "2026-12-07T15:37:03.939201+00:00"
     },
     "supercoppa": {
       "status": "ok",
-      "updatedAt": "2026-12-07T03:34:13.912577+00:00"
+      "updatedAt": "2026-12-07T15:37:03.939201+00:00"
     },
     "standings_seriea": {
       "status": "ok",
-      "updatedAt": "2026-12-07T03:34:13.912577+00:00"
+      "updatedAt": "2026-12-07T15:37:03.939201+00:00"
     },
     "standings_champions": {
       "status": "ok",
-      "updatedAt": "2026-12-07T03:34:13.912577+00:00"
+      "updatedAt": "2026-12-07T15:37:03.939201+00:00"
     },
     "standings_f1_drivers": {
       "status": "ok",
-      "updatedAt": "2026-12-07T03:34:13.912577+00:00",
+      "updatedAt": "2026-12-07T15:37:03.939201+00:00",
       "season": 2026
     },
     "standings_f1_constructors": {
       "status": "ok",
-      "updatedAt": "2026-12-07T03:34:13.912577+00:00",
+      "updatedAt": "2026-12-07T15:37:03.939201+00:00",
       "season": 2026
     },
     "standings_nfl": {
       "status": "ok",
-      "updatedAt": "2026-12-07T03:34:13.912577+00:00",
+      "updatedAt": "2026-12-07T15:37:03.939201+00:00",
       "season": 2026
     }
   },
