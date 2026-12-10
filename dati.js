@@ -10806,9 +10806,9 @@ window.calendarData = [
     "homeCrest": "https://crests.football-data.org/57.png",
     "awayCrest": "https://crests.football-data.org/86.png",
     "venue": "",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "IN_PLAY",
+    "homeScore": 2,
+    "awayScore": 4,
+    "status": "FINISHED",
     "matchday": 6,
     "isTop": false
   },
@@ -10826,9 +10826,9 @@ window.calendarData = [
     "homeCrest": "https://crests.football-data.org/4.png",
     "awayCrest": "https://crests.football-data.org/108.png",
     "venue": "",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "IN_PLAY",
+    "homeScore": 2,
+    "awayScore": 1,
+    "status": "FINISHED",
     "matchday": 6,
     "isTop": true
   },
@@ -10846,9 +10846,9 @@ window.calendarData = [
     "homeCrest": "https://crests.football-data.org/2016.png",
     "awayCrest": "https://crests.football-data.org/613.png",
     "venue": "",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "IN_PLAY",
+    "homeScore": 2,
+    "awayScore": 2,
+    "status": "FINISHED",
     "matchday": 6,
     "isTop": false
   },
@@ -10866,9 +10866,9 @@ window.calendarData = [
     "homeCrest": "https://crests.football-data.org/64.png",
     "awayCrest": "https://crests.football-data.org/503.png",
     "venue": "",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "IN_PLAY",
+    "homeScore": 1,
+    "awayScore": 2,
+    "status": "FINISHED",
     "matchday": 6,
     "isTop": false
   },
@@ -10886,9 +10886,9 @@ window.calendarData = [
     "homeCrest": "https://crests.football-data.org/674.png",
     "awayCrest": "https://crests.football-data.org/78.png",
     "venue": "",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "IN_PLAY",
+    "homeScore": 1,
+    "awayScore": 1,
+    "status": "FINISHED",
     "matchday": 6,
     "isTop": false
   },
@@ -10906,9 +10906,9 @@ window.calendarData = [
     "homeCrest": "https://crests.football-data.org/546.png",
     "awayCrest": "https://crests.football-data.org/5721.png",
     "venue": "",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "IN_PLAY",
+    "homeScore": 4,
+    "awayScore": 0,
+    "status": "FINISHED",
     "matchday": 6,
     "isTop": false
   },
@@ -10926,9 +10926,9 @@ window.calendarData = [
     "homeCrest": "https://crests.football-data.org/10.png",
     "awayCrest": "https://crests.football-data.org/521.png",
     "venue": "",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "IN_PLAY",
+    "homeScore": 0,
+    "awayScore": 1,
+    "status": "FINISHED",
     "matchday": 6,
     "isTop": false
   },
@@ -18713,6 +18713,17 @@ window.standingsData = {
   "champions": [
     {
       "pos": 1,
+      "name": "Real Madrid",
+      "crest": "https://crests.football-data.org/86.png",
+      "played": 6,
+      "won": 6,
+      "draw": 0,
+      "lost": 0,
+      "points": 18,
+      "diff": 12
+    },
+    {
+      "pos": 2,
       "name": "Barça",
       "crest": "https://crests.football-data.org/81.png",
       "played": 6,
@@ -18721,17 +18732,6 @@ window.standingsData = {
       "lost": 1,
       "points": 15,
       "diff": 12
-    },
-    {
-      "pos": 2,
-      "name": "Real Madrid",
-      "crest": "https://crests.football-data.org/86.png",
-      "played": 5,
-      "won": 5,
-      "draw": 0,
-      "lost": 0,
-      "points": 15,
-      "diff": 10
     },
     {
       "pos": 3,
@@ -18748,45 +18748,45 @@ window.standingsData = {
       "pos": 4,
       "name": "Como 1907",
       "crest": "https://crests.football-data.org/7397.png",
-      "played": 5,
+      "played": 6,
       "won": 4,
-      "draw": 0,
+      "draw": 1,
       "lost": 1,
-      "points": 12,
+      "points": 13,
       "diff": 14
     },
     {
       "pos": 5,
-      "name": "Liverpool",
-      "crest": "https://crests.football-data.org/64.png",
-      "played": 5,
-      "won": 4,
-      "draw": 0,
-      "lost": 1,
-      "points": 12,
-      "diff": 7
-    },
-    {
-      "pos": 6,
       "name": "Real Betis",
       "crest": "https://crests.football-data.org/90.png",
-      "played": 5,
+      "played": 6,
       "won": 4,
-      "draw": 0,
+      "draw": 1,
       "lost": 1,
-      "points": 12,
+      "points": 13,
       "diff": 4
     },
     {
+      "pos": 6,
+      "name": "Dortmund",
+      "crest": "https://crests.football-data.org/4.png",
+      "played": 6,
+      "won": 4,
+      "draw": 1,
+      "lost": 1,
+      "points": 13,
+      "diff": 3
+    },
+    {
       "pos": 7,
-      "name": "Arsenal",
-      "crest": "https://crests.football-data.org/57.png",
-      "played": 5,
-      "won": 3,
-      "draw": 2,
-      "lost": 0,
-      "points": 11,
-      "diff": 5
+      "name": "Liverpool",
+      "crest": "https://crests.football-data.org/64.png",
+      "played": 6,
+      "won": 4,
+      "draw": 0,
+      "lost": 2,
+      "points": 12,
+      "diff": 6
     },
     {
       "pos": 8,
@@ -18801,6 +18801,17 @@ window.standingsData = {
     },
     {
       "pos": 9,
+      "name": "Arsenal",
+      "crest": "https://crests.football-data.org/57.png",
+      "played": 6,
+      "won": 3,
+      "draw": 2,
+      "lost": 1,
+      "points": 11,
+      "diff": 3
+    },
+    {
+      "pos": 10,
       "name": "Aston Villa",
       "crest": "https://crests.football-data.org/58.png",
       "played": 6,
@@ -18811,7 +18822,7 @@ window.standingsData = {
       "diff": 5
     },
     {
-      "pos": 10,
+      "pos": 11,
       "name": "Man City",
       "crest": "https://crests.football-data.org/65.png",
       "played": 6,
@@ -18820,17 +18831,6 @@ window.standingsData = {
       "lost": 2,
       "points": 10,
       "diff": 4
-    },
-    {
-      "pos": 11,
-      "name": "Dortmund",
-      "crest": "https://crests.football-data.org/4.png",
-      "played": 5,
-      "won": 3,
-      "draw": 1,
-      "lost": 1,
-      "points": 10,
-      "diff": 2
     },
     {
       "pos": 12,
@@ -18847,15 +18847,26 @@ window.standingsData = {
       "pos": 13,
       "name": "Inter",
       "crest": "https://crests.football-data.org/108.png",
-      "played": 5,
+      "played": 6,
       "won": 3,
       "draw": 0,
-      "lost": 2,
+      "lost": 3,
       "points": 9,
-      "diff": 4
+      "diff": 3
     },
     {
       "pos": 14,
+      "name": "Porto",
+      "crest": "https://crests.football-data.org/503.png",
+      "played": 6,
+      "won": 3,
+      "draw": 0,
+      "lost": 3,
+      "points": 9,
+      "diff": 1
+    },
+    {
+      "pos": 15,
       "name": "Club Brugge",
       "crest": "https://crests.football-data.org/851.png",
       "played": 6,
@@ -18866,7 +18877,7 @@ window.standingsData = {
       "diff": 0
     },
     {
-      "pos": 15,
+      "pos": 16,
       "name": "Villarreal",
       "crest": "https://crests.football-data.org/94.png",
       "played": 6,
@@ -18877,7 +18888,18 @@ window.standingsData = {
       "diff": -3
     },
     {
-      "pos": 16,
+      "pos": 17,
+      "name": "Fenerbahçe",
+      "crest": "https://crests.football-data.org/613.png",
+      "played": 6,
+      "won": 2,
+      "draw": 3,
+      "lost": 1,
+      "points": 9,
+      "diff": -4
+    },
+    {
+      "pos": 18,
       "name": "Bayern",
       "crest": "https://crests.football-data.org/5.png",
       "played": 6,
@@ -18888,7 +18910,18 @@ window.standingsData = {
       "diff": 4
     },
     {
-      "pos": 17,
+      "pos": 19,
+      "name": "Atleti",
+      "crest": "https://crests.football-data.org/78.png",
+      "played": 6,
+      "won": 2,
+      "draw": 2,
+      "lost": 2,
+      "points": 8,
+      "diff": 1
+    },
+    {
+      "pos": 20,
       "name": "Man United",
       "crest": "https://crests.football-data.org/66.png",
       "played": 6,
@@ -18899,40 +18932,40 @@ window.standingsData = {
       "diff": 0
     },
     {
-      "pos": 18,
-      "name": "Fenerbahçe",
-      "crest": "https://crests.football-data.org/613.png",
-      "played": 5,
+      "pos": 21,
+      "name": "Shaktar",
+      "crest": "https://crests.football-data.org/1887.png",
+      "played": 6,
       "won": 2,
-      "draw": 2,
-      "lost": 1,
-      "points": 8,
-      "diff": -4
+      "draw": 1,
+      "lost": 3,
+      "points": 7,
+      "diff": 2
     },
     {
-      "pos": 19,
+      "pos": 22,
+      "name": "LASK",
+      "crest": "https://crests.football-data.org/2016.png",
+      "played": 6,
+      "won": 2,
+      "draw": 1,
+      "lost": 3,
+      "points": 7,
+      "diff": 0
+    },
+    {
+      "pos": 23,
       "name": "Stuttgart",
       "crest": "https://crests.football-data.org/10.png",
-      "played": 5,
+      "played": 6,
       "won": 2,
       "draw": 1,
-      "lost": 2,
+      "lost": 3,
       "points": 7,
-      "diff": 1
+      "diff": 0
     },
     {
-      "pos": 20,
-      "name": "Atleti",
-      "crest": "https://crests.football-data.org/78.png",
-      "played": 5,
-      "won": 2,
-      "draw": 1,
-      "lost": 2,
-      "points": 7,
-      "diff": 1
-    },
-    {
-      "pos": 21,
+      "pos": 24,
       "name": "Viking",
       "crest": "https://crests.football-data.org/5720.png",
       "played": 6,
@@ -18943,7 +18976,7 @@ window.standingsData = {
       "diff": -2
     },
     {
-      "pos": 22,
+      "pos": 25,
       "name": "Napoli",
       "crest": "https://crests.football-data.org/113.png",
       "played": 6,
@@ -18954,7 +18987,7 @@ window.standingsData = {
       "diff": -4
     },
     {
-      "pos": 23,
+      "pos": 26,
       "name": "RB Leipzig",
       "crest": "https://crests.football-data.org/721.png",
       "played": 6,
@@ -18965,18 +18998,29 @@ window.standingsData = {
       "diff": -4
     },
     {
-      "pos": 24,
-      "name": "Bodø/Glimt",
-      "crest": "https://crests.football-data.org/5721.png",
-      "played": 5,
+      "pos": 27,
+      "name": "Lille",
+      "crest": "https://crests.football-data.org/521.png",
+      "played": 6,
       "won": 2,
       "draw": 1,
-      "lost": 2,
+      "lost": 3,
       "points": 7,
       "diff": -4
     },
     {
-      "pos": 25,
+      "pos": 28,
+      "name": "Bodø/Glimt",
+      "crest": "https://crests.football-data.org/5721.png",
+      "played": 6,
+      "won": 2,
+      "draw": 1,
+      "lost": 3,
+      "points": 7,
+      "diff": -8
+    },
+    {
+      "pos": 29,
       "name": "Roma",
       "crest": "https://crests.football-data.org/100.png",
       "played": 6,
@@ -18987,40 +19031,29 @@ window.standingsData = {
       "diff": 2
     },
     {
-      "pos": 26,
-      "name": "LASK",
-      "crest": "https://crests.football-data.org/2016.png",
-      "played": 5,
+      "pos": 30,
+      "name": "RC Lens",
+      "crest": "https://crests.football-data.org/546.png",
+      "played": 6,
       "won": 2,
       "draw": 0,
-      "lost": 3,
+      "lost": 4,
       "points": 6,
-      "diff": 0
+      "diff": -10
     },
     {
-      "pos": 27,
-      "name": "Porto",
-      "crest": "https://crests.football-data.org/503.png",
-      "played": 5,
-      "won": 2,
-      "draw": 0,
-      "lost": 3,
-      "points": 6,
-      "diff": 0
-    },
-    {
-      "pos": 28,
-      "name": "Shaktar",
-      "crest": "https://crests.football-data.org/1887.png",
-      "played": 5,
+      "pos": 31,
+      "name": "PSV",
+      "crest": "https://crests.football-data.org/674.png",
+      "played": 6,
       "won": 1,
-      "draw": 1,
+      "draw": 2,
       "lost": 3,
-      "points": 4,
-      "diff": -1
+      "points": 5,
+      "diff": -5
     },
     {
-      "pos": 29,
+      "pos": 32,
       "name": "Slavia Praha",
       "crest": "https://crests.football-data.org/930.png",
       "played": 6,
@@ -19031,29 +19064,7 @@ window.standingsData = {
       "diff": -3
     },
     {
-      "pos": 30,
-      "name": "Lille",
-      "crest": "https://crests.football-data.org/521.png",
-      "played": 5,
-      "won": 1,
-      "draw": 1,
-      "lost": 3,
-      "points": 4,
-      "diff": -5
-    },
-    {
-      "pos": 31,
-      "name": "PSV",
-      "crest": "https://crests.football-data.org/674.png",
-      "played": 5,
-      "won": 1,
-      "draw": 1,
-      "lost": 3,
-      "points": 4,
-      "diff": -5
-    },
-    {
-      "pos": 32,
+      "pos": 33,
       "name": "PAE AEK",
       "crest": "https://crests.football-data.org/1899.png",
       "played": 6,
@@ -19064,7 +19075,7 @@ window.standingsData = {
       "diff": -7
     },
     {
-      "pos": 33,
+      "pos": 34,
       "name": "Feyenoord",
       "crest": "https://crests.football-data.org/675.png",
       "played": 6,
@@ -19075,7 +19086,7 @@ window.standingsData = {
       "diff": -9
     },
     {
-      "pos": 34,
+      "pos": 35,
       "name": "Sabah FK",
       "crest": "https://crests.football-data.org/10233.png",
       "played": 6,
@@ -19086,26 +19097,15 @@ window.standingsData = {
       "diff": -11
     },
     {
-      "pos": 35,
-      "name": "RC Lens",
-      "crest": "https://crests.football-data.org/546.png",
-      "played": 5,
-      "won": 1,
-      "draw": 0,
-      "lost": 4,
-      "points": 3,
-      "diff": -14
-    },
-    {
       "pos": 36,
       "name": "Sl. Bratislava",
       "crest": "https://crests.football-data.org/7509.png",
-      "played": 5,
+      "played": 6,
       "won": 0,
       "draw": 0,
-      "lost": 5,
+      "lost": 6,
       "points": 0,
-      "diff": -18
+      "diff": -21
     }
   ],
   "f1_drivers": [
@@ -20414,60 +20414,60 @@ window.standingsData = {
 
 window.calendarMeta = {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-09T21:16:21.712876+00:00",
+  "generatedAt": "2026-12-10T10:29:33.481200+00:00",
   "timezone": "Europe/Rome",
   "footballSeason": "2026/27",
   "sources": {
     "seriea": {
       "status": "ok",
-      "updatedAt": "2026-12-09T21:16:21.712876+00:00"
+      "updatedAt": "2026-12-10T10:29:33.481200+00:00"
     },
     "champions": {
       "status": "ok",
-      "updatedAt": "2026-12-09T21:16:21.712876+00:00"
+      "updatedAt": "2026-12-10T10:29:33.481200+00:00"
     },
     "nfl": {
       "status": "ok",
-      "updatedAt": "2026-12-09T21:16:21.712876+00:00",
+      "updatedAt": "2026-12-10T10:29:33.481200+00:00",
       "season": 2026
     },
     "f1": {
       "status": "ok",
-      "updatedAt": "2026-12-09T21:16:21.712876+00:00"
+      "updatedAt": "2026-12-10T10:29:33.481200+00:00"
     },
     "nazionale": {
       "status": "ok",
-      "updatedAt": "2026-12-09T21:16:21.712876+00:00"
+      "updatedAt": "2026-12-10T10:29:33.481200+00:00"
     },
     "coppa": {
       "status": "ok",
-      "updatedAt": "2026-12-09T21:16:21.712876+00:00"
+      "updatedAt": "2026-12-10T10:29:33.481200+00:00"
     },
     "supercoppa": {
       "status": "ok",
-      "updatedAt": "2026-12-09T21:16:21.712876+00:00"
+      "updatedAt": "2026-12-10T10:29:33.481200+00:00"
     },
     "standings_seriea": {
       "status": "ok",
-      "updatedAt": "2026-12-09T21:16:21.712876+00:00"
+      "updatedAt": "2026-12-10T10:29:33.481200+00:00"
     },
     "standings_champions": {
       "status": "ok",
-      "updatedAt": "2026-12-09T21:16:21.712876+00:00"
+      "updatedAt": "2026-12-10T10:29:33.481200+00:00"
     },
     "standings_f1_drivers": {
       "status": "ok",
-      "updatedAt": "2026-12-09T21:16:21.712876+00:00",
+      "updatedAt": "2026-12-10T10:29:33.481200+00:00",
       "season": 2026
     },
     "standings_f1_constructors": {
       "status": "ok",
-      "updatedAt": "2026-12-09T21:16:21.712876+00:00",
+      "updatedAt": "2026-12-10T10:29:33.481200+00:00",
       "season": 2026
     },
     "standings_nfl": {
       "status": "ok",
-      "updatedAt": "2026-12-09T21:16:21.712876+00:00",
+      "updatedAt": "2026-12-10T10:29:33.481200+00:00",
       "season": 2026
     }
   },
