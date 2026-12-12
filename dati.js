@@ -10965,9 +10965,9 @@ window.calendarData = [
     "homeCrest": "https://crests.football-data.org/115.png",
     "awayCrest": "https://crests.football-data.org/470.png",
     "venue": "",
-    "homeScore": 2,
-    "awayScore": 3,
-    "status": "FINISHED",
+    "homeScore": null,
+    "awayScore": null,
+    "status": "TIMED",
     "matchday": 15,
     "isTop": false
   },
@@ -10987,7 +10987,7 @@ window.calendarData = [
     "venue": "",
     "homeScore": null,
     "awayScore": null,
-    "status": "TIMED",
+    "status": "IN_PLAY",
     "matchday": 15,
     "isTop": false
   },
@@ -18614,11 +18614,11 @@ window.standingsData = {
       "pos": 12,
       "name": "Cagliari",
       "crest": "https://crests.football-data.org/104.png",
-      "played": 14,
+      "played": 15,
       "won": 5,
-      "draw": 1,
+      "draw": 2,
       "lost": 8,
-      "points": 16,
+      "points": 17,
       "diff": -10
     },
     {
@@ -18669,11 +18669,11 @@ window.standingsData = {
       "pos": 17,
       "name": "Venezia FC",
       "crest": "https://crests.football-data.org/454.png",
-      "played": 14,
+      "played": 15,
       "won": 3,
-      "draw": 1,
+      "draw": 2,
       "lost": 10,
-      "points": 10,
+      "points": 11,
       "diff": -16
     },
     {
@@ -20414,60 +20414,60 @@ window.standingsData = {
 
 window.calendarMeta = {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T23:42:19.667694+00:00",
+  "generatedAt": "2026-12-12T14:53:41.353095+00:00",
   "timezone": "Europe/Rome",
   "footballSeason": "2026/27",
   "sources": {
     "seriea": {
       "status": "ok",
-      "updatedAt": "2026-12-11T23:42:19.667694+00:00"
+      "updatedAt": "2026-12-12T14:53:41.353095+00:00"
     },
     "champions": {
       "status": "ok",
-      "updatedAt": "2026-12-11T23:42:19.667694+00:00"
+      "updatedAt": "2026-12-12T14:53:41.353095+00:00"
     },
     "nfl": {
       "status": "ok",
-      "updatedAt": "2026-12-11T23:42:19.667694+00:00",
+      "updatedAt": "2026-12-12T14:53:41.353095+00:00",
       "season": 2026
     },
     "f1": {
       "status": "ok",
-      "updatedAt": "2026-12-11T23:42:19.667694+00:00"
+      "updatedAt": "2026-12-12T14:53:41.353095+00:00"
     },
     "nazionale": {
       "status": "ok",
-      "updatedAt": "2026-12-11T23:42:19.667694+00:00"
+      "updatedAt": "2026-12-12T14:53:41.353095+00:00"
     },
     "coppa": {
       "status": "ok",
-      "updatedAt": "2026-12-11T23:42:19.667694+00:00"
+      "updatedAt": "2026-12-12T14:53:41.353095+00:00"
     },
     "supercoppa": {
       "status": "ok",
-      "updatedAt": "2026-12-11T23:42:19.667694+00:00"
+      "updatedAt": "2026-12-12T14:53:41.353095+00:00"
     },
     "standings_seriea": {
       "status": "ok",
-      "updatedAt": "2026-12-11T23:42:19.667694+00:00"
+      "updatedAt": "2026-12-12T14:53:41.353095+00:00"
     },
     "standings_champions": {
       "status": "ok",
-      "updatedAt": "2026-12-11T23:42:19.667694+00:00"
+      "updatedAt": "2026-12-12T14:53:41.353095+00:00"
     },
     "standings_f1_drivers": {
       "status": "ok",
-      "updatedAt": "2026-12-11T23:42:19.667694+00:00",
+      "updatedAt": "2026-12-12T14:53:41.353095+00:00",
       "season": 2026
     },
     "standings_f1_constructors": {
       "status": "ok",
-      "updatedAt": "2026-12-11T23:42:19.667694+00:00",
+      "updatedAt": "2026-12-12T14:53:41.353095+00:00",
       "season": 2026
     },
     "standings_nfl": {
       "status": "ok",
-      "updatedAt": "2026-12-11T23:42:19.667694+00:00",
+      "updatedAt": "2026-12-12T14:53:41.353095+00:00",
       "season": 2026
     }
   },
