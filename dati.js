@@ -11045,9 +11045,9 @@ window.calendarData = [
     "homeCrest": "https://crests.football-data.org/110.png",
     "awayCrest": "https://crests.football-data.org/100.png",
     "venue": "",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "TIMED",
+    "homeScore": 2,
+    "awayScore": 1,
+    "status": "FINISHED",
     "matchday": 15,
     "isTop": false
   },
@@ -11065,9 +11065,9 @@ window.calendarData = [
     "homeCrest": "https://crests.football-data.org/108.png",
     "awayCrest": "https://crests.football-data.org/586.png",
     "venue": "",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "TIMED",
+    "homeScore": 3,
+    "awayScore": 3,
+    "status": "FINISHED",
     "matchday": 15,
     "isTop": true
   },
@@ -11085,9 +11085,9 @@ window.calendarData = [
     "homeCrest": "https://crests.football-data.org/112.png",
     "awayCrest": "https://crests.football-data.org/99.png",
     "venue": "",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "TIMED",
+    "homeScore": 1,
+    "awayScore": 0,
+    "status": "FINISHED",
     "matchday": 15,
     "isTop": false
   },
@@ -11276,9 +11276,9 @@ window.calendarData = [
     "homeCrest": "https://crests.football-data.org/113.png",
     "awayCrest": "https://crests.football-data.org/98.png",
     "venue": "",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "TIMED",
+    "homeScore": 1,
+    "awayScore": 1,
+    "status": "FINISHED",
     "matchday": 15,
     "isTop": false
   },
@@ -11296,9 +11296,9 @@ window.calendarData = [
     "homeCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png",
     "awayCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
     "venue": "Allegiant Stadium, Las Vegas",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "IN_PLAY",
+    "homeScore": "18",
+    "awayScore": "41",
+    "status": "FINISHED",
     "isTop": false
   },
   {
@@ -11315,9 +11315,9 @@ window.calendarData = [
     "homeCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
     "awayCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
     "venue": "Levi's Stadium, Santa Clara",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "IN_PLAY",
+    "homeScore": "27",
+    "awayScore": "12",
+    "status": "FINISHED",
     "isTop": false
   },
   {
@@ -11334,9 +11334,9 @@ window.calendarData = [
     "homeCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
     "awayCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
     "venue": "Lumen Field, Seattle",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "IN_PLAY",
+    "homeScore": "38",
+    "awayScore": "10",
+    "status": "FINISHED",
     "isTop": false
   },
   {
@@ -11353,9 +11353,9 @@ window.calendarData = [
     "homeCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
     "awayCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
     "venue": "Lambeau Field, Green Bay",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "SCHEDULED",
+    "homeScore": "37",
+    "awayScore": "40",
+    "status": "FINISHED",
     "isTop": false
   },
   {
@@ -19370,11 +19370,11 @@ window.standingsData = {
         {
           "name": "Buffalo Bills",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
-          "wins": 10,
+          "wins": 11,
           "losses": 2,
           "ties": 0,
-          "pct": ".833",
-          "diff": 106,
+          "pct": ".846",
+          "diff": 109,
           "seed": 1,
           "div": "AFC East",
           "conf": "AFC",
@@ -19496,7 +19496,7 @@ window.standingsData = {
           "ties": 0,
           "pct": ".385",
           "diff": 34,
-          "seed": 10,
+          "seed": 9,
           "div": "AFC South",
           "conf": "AFC",
           "pos": 2
@@ -19522,7 +19522,7 @@ window.standingsData = {
           "ties": 0,
           "pct": ".154",
           "diff": -110,
-          "seed": 14,
+          "seed": 15,
           "div": "AFC South",
           "conf": "AFC",
           "pos": 4
@@ -19559,11 +19559,11 @@ window.standingsData = {
           "name": "Las Vegas Raiders",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lv.png",
           "wins": 5,
-          "losses": 7,
+          "losses": 8,
           "ties": 0,
-          "pct": ".417",
-          "diff": -49,
-          "seed": 9,
+          "pct": ".385",
+          "diff": -72,
+          "seed": 10,
           "div": "AFC West",
           "conf": "AFC",
           "pos": 3
@@ -19571,12 +19571,12 @@ window.standingsData = {
         {
           "name": "Los Angeles Chargers",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
-          "wins": 1,
+          "wins": 2,
           "losses": 11,
           "ties": 0,
-          "pct": ".083",
-          "diff": -131,
-          "seed": 15,
+          "pct": ".154",
+          "diff": -108,
+          "seed": 14,
           "div": "AFC West",
           "conf": "AFC",
           "pos": 4
@@ -19587,10 +19587,10 @@ window.standingsData = {
           "name": "New York Giants",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
           "wins": 7,
-          "losses": 4,
+          "losses": 5,
           "ties": 1,
-          "pct": ".625",
-          "diff": 6,
+          "pct": ".577",
+          "diff": -22,
           "seed": 3,
           "div": "NFC East",
           "conf": "NFC",
@@ -19680,11 +19680,11 @@ window.standingsData = {
           "name": "Green Bay Packers",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
           "wins": 7,
-          "losses": 5,
+          "losses": 6,
           "ties": 0,
-          "pct": ".583",
-          "diff": 5,
-          "seed": 7,
+          "pct": ".538",
+          "diff": 2,
+          "seed": 9,
           "div": "NFC North",
           "conf": "NFC",
           "pos": 4
@@ -19748,11 +19748,11 @@ window.standingsData = {
         {
           "name": "San Francisco 49ers",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
-          "wins": 11,
+          "wins": 12,
           "losses": 1,
           "ties": 0,
-          "pct": ".917",
-          "diff": 123,
+          "pct": ".923",
+          "diff": 138,
           "seed": 1,
           "div": "NFC West",
           "conf": "NFC",
@@ -19761,12 +19761,12 @@ window.standingsData = {
         {
           "name": "Seattle Seahawks",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
-          "wins": 7,
+          "wins": 8,
           "losses": 5,
           "ties": 0,
-          "pct": ".583",
-          "diff": 71,
-          "seed": 8,
+          "pct": ".615",
+          "diff": 99,
+          "seed": 7,
           "div": "NFC West",
           "conf": "NFC",
           "pos": 2
@@ -19775,11 +19775,11 @@ window.standingsData = {
           "name": "Los Angeles Rams",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
           "wins": 7,
-          "losses": 5,
+          "losses": 6,
           "ties": 0,
-          "pct": ".583",
-          "diff": 67,
-          "seed": 9,
+          "pct": ".538",
+          "diff": 52,
+          "seed": 8,
           "div": "NFC West",
           "conf": "NFC",
           "pos": 3
@@ -19804,11 +19804,11 @@ window.standingsData = {
         {
           "name": "Buffalo Bills",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
-          "wins": 10,
+          "wins": 11,
           "losses": 2,
           "ties": 0,
-          "pct": ".833",
-          "diff": 106,
+          "pct": ".846",
+          "diff": 109,
           "seed": 1,
           "div": "AFC East",
           "conf": "AFC",
@@ -19906,19 +19906,6 @@ window.standingsData = {
           "pos": 2
         },
         {
-          "name": "Las Vegas Raiders",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lv.png",
-          "wins": 5,
-          "losses": 7,
-          "ties": 0,
-          "pct": ".417",
-          "diff": -49,
-          "seed": 9,
-          "div": "AFC West",
-          "conf": "AFC",
-          "pos": 3
-        },
-        {
           "name": "Houston Texans",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
           "wins": 5,
@@ -19926,10 +19913,23 @@ window.standingsData = {
           "ties": 0,
           "pct": ".385",
           "diff": 34,
-          "seed": 10,
+          "seed": 9,
           "div": "AFC South",
           "conf": "AFC",
           "pos": 2
+        },
+        {
+          "name": "Las Vegas Raiders",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lv.png",
+          "wins": 5,
+          "losses": 8,
+          "ties": 0,
+          "pct": ".385",
+          "diff": -72,
+          "seed": 10,
+          "div": "AFC West",
+          "conf": "AFC",
+          "pos": 3
         },
         {
           "name": "New York Jets",
@@ -19971,6 +19971,19 @@ window.standingsData = {
           "pos": 3
         },
         {
+          "name": "Los Angeles Chargers",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
+          "wins": 2,
+          "losses": 11,
+          "ties": 0,
+          "pct": ".154",
+          "diff": -108,
+          "seed": 14,
+          "div": "AFC West",
+          "conf": "AFC",
+          "pos": 4
+        },
+        {
           "name": "Tennessee Titans",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png",
           "wins": 2,
@@ -19978,21 +19991,8 @@ window.standingsData = {
           "ties": 0,
           "pct": ".154",
           "diff": -110,
-          "seed": 14,
-          "div": "AFC South",
-          "conf": "AFC",
-          "pos": 4
-        },
-        {
-          "name": "Los Angeles Chargers",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
-          "wins": 1,
-          "losses": 11,
-          "ties": 0,
-          "pct": ".083",
-          "diff": -131,
           "seed": 15,
-          "div": "AFC West",
+          "div": "AFC South",
           "conf": "AFC",
           "pos": 4
         },
@@ -20014,11 +20014,11 @@ window.standingsData = {
         {
           "name": "San Francisco 49ers",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
-          "wins": 11,
+          "wins": 12,
           "losses": 1,
           "ties": 0,
-          "pct": ".917",
-          "diff": 123,
+          "pct": ".923",
+          "diff": 138,
           "seed": 1,
           "div": "NFC West",
           "conf": "NFC",
@@ -20041,10 +20041,10 @@ window.standingsData = {
           "name": "New York Giants",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
           "wins": 7,
-          "losses": 4,
+          "losses": 5,
           "ties": 1,
-          "pct": ".625",
-          "diff": 6,
+          "pct": ".577",
+          "diff": -22,
           "seed": 3,
           "div": "NFC East",
           "conf": "NFC",
@@ -20090,27 +20090,14 @@ window.standingsData = {
           "pos": 3
         },
         {
-          "name": "Green Bay Packers",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
-          "wins": 7,
-          "losses": 5,
-          "ties": 0,
-          "pct": ".583",
-          "diff": 5,
-          "seed": 7,
-          "div": "NFC North",
-          "conf": "NFC",
-          "pos": 4
-        },
-        {
           "name": "Seattle Seahawks",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
-          "wins": 7,
+          "wins": 8,
           "losses": 5,
           "ties": 0,
-          "pct": ".583",
-          "diff": 71,
-          "seed": 8,
+          "pct": ".615",
+          "diff": 99,
+          "seed": 7,
           "div": "NFC West",
           "conf": "NFC",
           "pos": 2
@@ -20119,14 +20106,27 @@ window.standingsData = {
           "name": "Los Angeles Rams",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
           "wins": 7,
-          "losses": 5,
+          "losses": 6,
           "ties": 0,
-          "pct": ".583",
-          "diff": 67,
-          "seed": 9,
+          "pct": ".538",
+          "diff": 52,
+          "seed": 8,
           "div": "NFC West",
           "conf": "NFC",
           "pos": 3
+        },
+        {
+          "name": "Green Bay Packers",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
+          "wins": 7,
+          "losses": 6,
+          "ties": 0,
+          "pct": ".538",
+          "diff": 2,
+          "seed": 9,
+          "div": "NFC North",
+          "conf": "NFC",
+          "pos": 4
         },
         {
           "name": "Washington Commanders",
@@ -20226,11 +20226,11 @@ window.standingsData = {
         {
           "name": "Buffalo Bills",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
-          "wins": 10,
+          "wins": 11,
           "losses": 2,
           "ties": 0,
-          "pct": ".833",
-          "diff": 106,
+          "pct": ".846",
+          "diff": 109,
           "seed": 1,
           "div": "AFC East",
           "conf": "AFC",
@@ -20319,11 +20319,11 @@ window.standingsData = {
         {
           "name": "San Francisco 49ers",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
-          "wins": 11,
+          "wins": 12,
           "losses": 1,
           "ties": 0,
-          "pct": ".917",
-          "diff": 123,
+          "pct": ".923",
+          "diff": 138,
           "seed": 1,
           "div": "NFC West",
           "conf": "NFC",
@@ -20346,10 +20346,10 @@ window.standingsData = {
           "name": "New York Giants",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
           "wins": 7,
-          "losses": 4,
+          "losses": 5,
           "ties": 1,
-          "pct": ".625",
-          "diff": 6,
+          "pct": ".577",
+          "diff": -22,
           "seed": 3,
           "div": "NFC East",
           "conf": "NFC",
@@ -20395,17 +20395,17 @@ window.standingsData = {
           "pos": 3
         },
         {
-          "name": "Green Bay Packers",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
-          "wins": 7,
+          "name": "Seattle Seahawks",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
+          "wins": 8,
           "losses": 5,
           "ties": 0,
-          "pct": ".583",
-          "diff": 5,
+          "pct": ".615",
+          "diff": 99,
           "seed": 7,
-          "div": "NFC North",
+          "div": "NFC West",
           "conf": "NFC",
-          "pos": 4
+          "pos": 2
         }
       ]
     }
@@ -20414,60 +20414,60 @@ window.standingsData = {
 
 window.calendarMeta = {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-13T23:52:42.239087+00:00",
+  "generatedAt": "2026-12-14T14:25:06.767801+00:00",
   "timezone": "Europe/Rome",
   "footballSeason": "2026/27",
   "sources": {
     "seriea": {
       "status": "ok",
-      "updatedAt": "2026-12-13T23:52:42.239087+00:00"
+      "updatedAt": "2026-12-14T14:25:06.767801+00:00"
     },
     "champions": {
       "status": "ok",
-      "updatedAt": "2026-12-13T23:52:42.239087+00:00"
+      "updatedAt": "2026-12-14T14:25:06.767801+00:00"
     },
     "nfl": {
       "status": "ok",
-      "updatedAt": "2026-12-13T23:52:42.239087+00:00",
+      "updatedAt": "2026-12-14T14:25:06.767801+00:00",
       "season": 2026
     },
     "f1": {
       "status": "ok",
-      "updatedAt": "2026-12-13T23:52:42.239087+00:00"
+      "updatedAt": "2026-12-14T14:25:06.767801+00:00"
     },
     "nazionale": {
       "status": "ok",
-      "updatedAt": "2026-12-13T23:52:42.239087+00:00"
+      "updatedAt": "2026-12-14T14:25:06.767801+00:00"
     },
     "coppa": {
       "status": "ok",
-      "updatedAt": "2026-12-13T23:52:42.239087+00:00"
+      "updatedAt": "2026-12-14T14:25:06.767801+00:00"
     },
     "supercoppa": {
       "status": "ok",
-      "updatedAt": "2026-12-13T23:52:42.239087+00:00"
+      "updatedAt": "2026-12-14T14:25:06.767801+00:00"
     },
     "standings_seriea": {
       "status": "ok",
-      "updatedAt": "2026-12-13T23:52:42.239087+00:00"
+      "updatedAt": "2026-12-14T14:25:06.767801+00:00"
     },
     "standings_champions": {
       "status": "ok",
-      "updatedAt": "2026-12-13T23:52:42.239087+00:00"
+      "updatedAt": "2026-12-14T14:25:06.767801+00:00"
     },
     "standings_f1_drivers": {
       "status": "ok",
-      "updatedAt": "2026-12-13T23:52:42.239087+00:00",
+      "updatedAt": "2026-12-14T14:25:06.767801+00:00",
       "season": 2026
     },
     "standings_f1_constructors": {
       "status": "ok",
-      "updatedAt": "2026-12-13T23:52:42.239087+00:00",
+      "updatedAt": "2026-12-14T14:25:06.767801+00:00",
       "season": 2026
     },
     "standings_nfl": {
       "status": "ok",
-      "updatedAt": "2026-12-13T23:52:42.239087+00:00",
+      "updatedAt": "2026-12-14T14:25:06.767801+00:00",
       "season": 2026
     }
   },
