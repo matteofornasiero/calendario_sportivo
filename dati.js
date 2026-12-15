@@ -11372,9 +11372,9 @@ window.calendarData = [
     "homeCrest": "https://crests.football-data.org/102.png",
     "awayCrest": "https://crests.football-data.org/107.png",
     "venue": "",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "TIMED",
+    "homeScore": 3,
+    "awayScore": 0,
+    "status": "FINISHED",
     "matchday": 15,
     "isTop": false
   },
@@ -11392,9 +11392,9 @@ window.calendarData = [
     "homeCrest": "https://crests.football-data.org/109.png",
     "awayCrest": "https://crests.football-data.org/5911.png",
     "venue": "",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "TIMED",
+    "homeScore": 1,
+    "awayScore": 2,
+    "status": "FINISHED",
     "matchday": 15,
     "isTop": false
   },
@@ -11412,9 +11412,9 @@ window.calendarData = [
     "homeCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
     "awayCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
     "venue": "EverBank Stadium, Jacksonville",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "SCHEDULED",
+    "homeScore": "27",
+    "awayScore": "9",
+    "status": "FINISHED",
     "isTop": false
   },
   {
@@ -12055,6 +12055,44 @@ window.calendarData = [
     "isTop": false
   },
   {
+    "date": "2026-12-26",
+    "time": "22:30",
+    "timeConfirmed": true,
+    "startUtc": "2026-12-26T21:30:00+00:00",
+    "id": "espn-nfl-401873145",
+    "title": "CIN @ IND",
+    "sport": "nfl",
+    "loc": "Week 16",
+    "home": "Indianapolis Colts",
+    "away": "Cincinnati Bengals",
+    "homeCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png",
+    "awayCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
+    "venue": "Lucas Oil Stadium, Indianapolis",
+    "homeScore": null,
+    "awayScore": null,
+    "status": "SCHEDULED",
+    "isTop": false
+  },
+  {
+    "date": "2026-12-27",
+    "time": "02:00",
+    "timeConfirmed": true,
+    "startUtc": "2026-12-27T01:00:00+00:00",
+    "id": "espn-nfl-401873147",
+    "title": "WSH @ MIN",
+    "sport": "nfl",
+    "loc": "Week 16",
+    "home": "Minnesota Vikings",
+    "away": "Washington Commanders",
+    "homeCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
+    "awayCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
+    "venue": "U.S. Bank Stadium, Minneapolis",
+    "homeScore": null,
+    "awayScore": null,
+    "status": "SCHEDULED",
+    "isTop": false
+  },
+  {
     "date": "2026-12-27",
     "time": "19:00",
     "timeConfirmed": true,
@@ -12068,6 +12106,25 @@ window.calendarData = [
     "homeCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png",
     "awayCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
     "venue": "Caesars Superdome, New Orleans",
+    "homeScore": null,
+    "awayScore": null,
+    "status": "SCHEDULED",
+    "isTop": false
+  },
+  {
+    "date": "2026-12-27",
+    "time": "19:00",
+    "timeConfirmed": true,
+    "startUtc": "2026-12-27T18:00:00+00:00",
+    "id": "espn-nfl-401873144",
+    "title": "CAR @ PIT",
+    "sport": "nfl",
+    "loc": "Week 16",
+    "home": "Pittsburgh Steelers",
+    "away": "Carolina Panthers",
+    "homeCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
+    "awayCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
+    "venue": "Acrisure Stadium, Pittsburgh",
     "homeScore": null,
     "awayScore": null,
     "status": "SCHEDULED",
@@ -12132,6 +12189,25 @@ window.calendarData = [
   },
   {
     "date": "2026-12-27",
+    "time": "19:00",
+    "timeConfirmed": true,
+    "startUtc": "2026-12-27T18:00:00+00:00",
+    "id": "espn-nfl-401873146",
+    "title": "TB @ ATL",
+    "sport": "nfl",
+    "loc": "Week 16",
+    "home": "Atlanta Falcons",
+    "away": "Tampa Bay Buccaneers",
+    "homeCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png",
+    "awayCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
+    "venue": "Mercedes-Benz Stadium, Atlanta",
+    "homeScore": null,
+    "awayScore": null,
+    "status": "SCHEDULED",
+    "isTop": false
+  },
+  {
+    "date": "2026-12-27",
     "time": "22:05",
     "timeConfirmed": true,
     "startUtc": "2026-12-27T21:05:00+00:00",
@@ -12163,82 +12239,6 @@ window.calendarData = [
     "homeCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
     "awayCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
     "venue": "Arrowhead Stadium, Kansas City",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "SCHEDULED",
-    "isTop": false
-  },
-  {
-    "date": "2026-12-27",
-    "time": "",
-    "timeConfirmed": false,
-    "startUtc": null,
-    "id": "espn-nfl-401873144",
-    "title": "CAR @ PIT",
-    "sport": "nfl",
-    "loc": "Week 16",
-    "home": "Pittsburgh Steelers",
-    "away": "Carolina Panthers",
-    "homeCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
-    "awayCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
-    "venue": "Acrisure Stadium, Pittsburgh",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "SCHEDULED",
-    "isTop": false
-  },
-  {
-    "date": "2026-12-27",
-    "time": "",
-    "timeConfirmed": false,
-    "startUtc": null,
-    "id": "espn-nfl-401873145",
-    "title": "CIN @ IND",
-    "sport": "nfl",
-    "loc": "Week 16",
-    "home": "Indianapolis Colts",
-    "away": "Cincinnati Bengals",
-    "homeCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png",
-    "awayCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
-    "venue": "Lucas Oil Stadium, Indianapolis",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "SCHEDULED",
-    "isTop": false
-  },
-  {
-    "date": "2026-12-27",
-    "time": "",
-    "timeConfirmed": false,
-    "startUtc": null,
-    "id": "espn-nfl-401873146",
-    "title": "TB @ ATL",
-    "sport": "nfl",
-    "loc": "Week 16",
-    "home": "Atlanta Falcons",
-    "away": "Tampa Bay Buccaneers",
-    "homeCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png",
-    "awayCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
-    "venue": "Mercedes-Benz Stadium, Atlanta",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "SCHEDULED",
-    "isTop": false
-  },
-  {
-    "date": "2026-12-27",
-    "time": "",
-    "timeConfirmed": false,
-    "startUtc": null,
-    "id": "espn-nfl-401873147",
-    "title": "WSH @ MIN",
-    "sport": "nfl",
-    "loc": "Week 16",
-    "home": "Minnesota Vikings",
-    "away": "Washington Commanders",
-    "homeCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
-    "awayCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
-    "venue": "U.S. Bank Stadium, Minneapolis",
     "homeScore": null,
     "awayScore": null,
     "status": "SCHEDULED",
@@ -18559,12 +18559,12 @@ window.standingsData = {
       "pos": 7,
       "name": "Juventus",
       "crest": "https://crests.football-data.org/109.png",
-      "played": 14,
+      "played": 15,
       "won": 7,
       "draw": 3,
-      "lost": 4,
+      "lost": 5,
       "points": 24,
-      "diff": 8
+      "diff": 7
     },
     {
       "pos": 8,
@@ -18579,6 +18579,17 @@ window.standingsData = {
     },
     {
       "pos": 9,
+      "name": "Atalanta",
+      "crest": "https://crests.football-data.org/102.png",
+      "played": 15,
+      "won": 6,
+      "draw": 4,
+      "lost": 5,
+      "points": 22,
+      "diff": 1
+    },
+    {
+      "pos": 10,
       "name": "Napoli",
       "crest": "https://crests.football-data.org/113.png",
       "played": 15,
@@ -18589,26 +18600,15 @@ window.standingsData = {
       "diff": 4
     },
     {
-      "pos": 10,
-      "name": "Atalanta",
-      "crest": "https://crests.football-data.org/102.png",
-      "played": 14,
-      "won": 5,
-      "draw": 4,
-      "lost": 5,
-      "points": 19,
-      "diff": -2
-    },
-    {
       "pos": 11,
       "name": "Genoa",
       "crest": "https://crests.football-data.org/107.png",
-      "played": 14,
+      "played": 15,
       "won": 5,
       "draw": 2,
-      "lost": 7,
+      "lost": 8,
       "points": 17,
-      "diff": -7
+      "diff": -10
     },
     {
       "pos": 12,
@@ -18636,12 +18636,12 @@ window.standingsData = {
       "pos": 14,
       "name": "Monza",
       "crest": "https://crests.football-data.org/5911.png",
-      "played": 14,
-      "won": 4,
+      "played": 15,
+      "won": 5,
       "draw": 1,
       "lost": 9,
-      "points": 13,
-      "diff": -7
+      "points": 16,
+      "diff": -6
     },
     {
       "pos": 15,
@@ -19429,23 +19429,10 @@ window.standingsData = {
           "ties": 0,
           "pct": ".692",
           "diff": 86,
-          "seed": 3,
+          "seed": 4,
           "div": "AFC North",
           "conf": "AFC",
           "pos": 1
-        },
-        {
-          "name": "Pittsburgh Steelers",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
-          "wins": 8,
-          "losses": 4,
-          "ties": 0,
-          "pct": ".667",
-          "diff": 38,
-          "seed": 6,
-          "div": "AFC North",
-          "conf": "AFC",
-          "pos": 2
         },
         {
           "name": "Cleveland Browns",
@@ -19455,6 +19442,19 @@ window.standingsData = {
           "ties": 0,
           "pct": ".615",
           "diff": -4,
+          "seed": 6,
+          "div": "AFC North",
+          "conf": "AFC",
+          "pos": 2
+        },
+        {
+          "name": "Pittsburgh Steelers",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
+          "wins": 8,
+          "losses": 5,
+          "ties": 0,
+          "pct": ".615",
+          "diff": 20,
           "seed": 7,
           "div": "AFC North",
           "conf": "AFC",
@@ -19478,12 +19478,12 @@ window.standingsData = {
         {
           "name": "Jacksonville Jaguars",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
-          "wins": 8,
+          "wins": 9,
           "losses": 4,
           "ties": 0,
-          "pct": ".667",
-          "diff": 119,
-          "seed": 4,
+          "pct": ".692",
+          "diff": 137,
+          "seed": 3,
           "div": "AFC South",
           "conf": "AFC",
           "pos": 1
@@ -19828,6 +19828,19 @@ window.standingsData = {
           "pos": 1
         },
         {
+          "name": "Jacksonville Jaguars",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
+          "wins": 9,
+          "losses": 4,
+          "ties": 0,
+          "pct": ".692",
+          "diff": 137,
+          "seed": 3,
+          "div": "AFC South",
+          "conf": "AFC",
+          "pos": 1
+        },
+        {
           "name": "Cincinnati Bengals",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
           "wins": 9,
@@ -19835,21 +19848,8 @@ window.standingsData = {
           "ties": 0,
           "pct": ".692",
           "diff": 86,
-          "seed": 3,
-          "div": "AFC North",
-          "conf": "AFC",
-          "pos": 1
-        },
-        {
-          "name": "Jacksonville Jaguars",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
-          "wins": 8,
-          "losses": 4,
-          "ties": 0,
-          "pct": ".667",
-          "diff": 119,
           "seed": 4,
-          "div": "AFC South",
+          "div": "AFC North",
           "conf": "AFC",
           "pos": 1
         },
@@ -19867,19 +19867,6 @@ window.standingsData = {
           "pos": 2
         },
         {
-          "name": "Pittsburgh Steelers",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
-          "wins": 8,
-          "losses": 4,
-          "ties": 0,
-          "pct": ".667",
-          "diff": 38,
-          "seed": 6,
-          "div": "AFC North",
-          "conf": "AFC",
-          "pos": 2
-        },
-        {
           "name": "Cleveland Browns",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
           "wins": 8,
@@ -19887,6 +19874,19 @@ window.standingsData = {
           "ties": 0,
           "pct": ".615",
           "diff": -4,
+          "seed": 6,
+          "div": "AFC North",
+          "conf": "AFC",
+          "pos": 2
+        },
+        {
+          "name": "Pittsburgh Steelers",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
+          "wins": 8,
+          "losses": 5,
+          "ties": 0,
+          "pct": ".615",
+          "diff": 20,
           "seed": 7,
           "div": "AFC North",
           "conf": "AFC",
@@ -20250,6 +20250,19 @@ window.standingsData = {
           "pos": 1
         },
         {
+          "name": "Jacksonville Jaguars",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
+          "wins": 9,
+          "losses": 4,
+          "ties": 0,
+          "pct": ".692",
+          "diff": 137,
+          "seed": 3,
+          "div": "AFC South",
+          "conf": "AFC",
+          "pos": 1
+        },
+        {
           "name": "Cincinnati Bengals",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
           "wins": 9,
@@ -20257,21 +20270,8 @@ window.standingsData = {
           "ties": 0,
           "pct": ".692",
           "diff": 86,
-          "seed": 3,
-          "div": "AFC North",
-          "conf": "AFC",
-          "pos": 1
-        },
-        {
-          "name": "Jacksonville Jaguars",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
-          "wins": 8,
-          "losses": 4,
-          "ties": 0,
-          "pct": ".667",
-          "diff": 119,
           "seed": 4,
-          "div": "AFC South",
+          "div": "AFC North",
           "conf": "AFC",
           "pos": 1
         },
@@ -20289,19 +20289,6 @@ window.standingsData = {
           "pos": 2
         },
         {
-          "name": "Pittsburgh Steelers",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
-          "wins": 8,
-          "losses": 4,
-          "ties": 0,
-          "pct": ".667",
-          "diff": 38,
-          "seed": 6,
-          "div": "AFC North",
-          "conf": "AFC",
-          "pos": 2
-        },
-        {
           "name": "Cleveland Browns",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
           "wins": 8,
@@ -20309,6 +20296,19 @@ window.standingsData = {
           "ties": 0,
           "pct": ".615",
           "diff": -4,
+          "seed": 6,
+          "div": "AFC North",
+          "conf": "AFC",
+          "pos": 2
+        },
+        {
+          "name": "Pittsburgh Steelers",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
+          "wins": 8,
+          "losses": 5,
+          "ties": 0,
+          "pct": ".615",
+          "diff": 20,
           "seed": 7,
           "div": "AFC North",
           "conf": "AFC",
@@ -20414,60 +20414,60 @@ window.standingsData = {
 
 window.calendarMeta = {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-14T14:25:06.767801+00:00",
+  "generatedAt": "2026-12-15T12:46:49.855836+00:00",
   "timezone": "Europe/Rome",
   "footballSeason": "2026/27",
   "sources": {
     "seriea": {
       "status": "ok",
-      "updatedAt": "2026-12-14T14:25:06.767801+00:00"
+      "updatedAt": "2026-12-15T12:46:49.855836+00:00"
     },
     "champions": {
       "status": "ok",
-      "updatedAt": "2026-12-14T14:25:06.767801+00:00"
+      "updatedAt": "2026-12-15T12:46:49.855836+00:00"
     },
     "nfl": {
       "status": "ok",
-      "updatedAt": "2026-12-14T14:25:06.767801+00:00",
+      "updatedAt": "2026-12-15T12:46:49.855836+00:00",
       "season": 2026
     },
     "f1": {
       "status": "ok",
-      "updatedAt": "2026-12-14T14:25:06.767801+00:00"
+      "updatedAt": "2026-12-15T12:46:49.855836+00:00"
     },
     "nazionale": {
       "status": "ok",
-      "updatedAt": "2026-12-14T14:25:06.767801+00:00"
+      "updatedAt": "2026-12-15T12:46:49.855836+00:00"
     },
     "coppa": {
       "status": "ok",
-      "updatedAt": "2026-12-14T14:25:06.767801+00:00"
+      "updatedAt": "2026-12-15T12:46:49.855836+00:00"
     },
     "supercoppa": {
       "status": "ok",
-      "updatedAt": "2026-12-14T14:25:06.767801+00:00"
+      "updatedAt": "2026-12-15T12:46:49.855836+00:00"
     },
     "standings_seriea": {
       "status": "ok",
-      "updatedAt": "2026-12-14T14:25:06.767801+00:00"
+      "updatedAt": "2026-12-15T12:46:49.855836+00:00"
     },
     "standings_champions": {
       "status": "ok",
-      "updatedAt": "2026-12-14T14:25:06.767801+00:00"
+      "updatedAt": "2026-12-15T12:46:49.855836+00:00"
     },
     "standings_f1_drivers": {
       "status": "ok",
-      "updatedAt": "2026-12-14T14:25:06.767801+00:00",
+      "updatedAt": "2026-12-15T12:46:49.855836+00:00",
       "season": 2026
     },
     "standings_f1_constructors": {
       "status": "ok",
-      "updatedAt": "2026-12-14T14:25:06.767801+00:00",
+      "updatedAt": "2026-12-15T12:46:49.855836+00:00",
       "season": 2026
     },
     "standings_nfl": {
       "status": "ok",
-      "updatedAt": "2026-12-14T14:25:06.767801+00:00",
+      "updatedAt": "2026-12-15T12:46:49.855836+00:00",
       "season": 2026
     }
   },
