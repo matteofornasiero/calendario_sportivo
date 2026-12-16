@@ -84,7 +84,7 @@
     {
       "name": "Bologna",
       "path": "calendari/squadra/bologna.ics",
-      "count": 39
+      "count": 40
     },
     {
       "name": "Buffalo Bills",
@@ -524,7 +524,7 @@
     {
       "name": "TBD Away",
       "path": "calendari/squadra/tbd-away.ics",
-      "count": 7
+      "count": 6
     },
     {
       "name": "TBD Home",
