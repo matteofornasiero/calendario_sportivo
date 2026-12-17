@@ -11450,9 +11450,9 @@ window.calendarData = [
     "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
     "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
     "venue": "Stadio Diego Armando Maradona, Napoli",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "SCHEDULED",
+    "homeScore": "1",
+    "awayScore": "1",
+    "status": "FINISHED",
     "isTop": false
   },
   {
@@ -15138,14 +15138,14 @@ window.calendarData = [
     "time": "",
     "timeConfirmed": false,
     "startUtc": null,
-    "id": "espn-seriea-401912259",
-    "title": "TBD Home - Juventus",
+    "id": "espn-seriea-401912254",
+    "title": "TBD Home - Fiorentina",
     "sport": "seriea",
     "loc": "Coppa Italia",
     "home": "TBD Home",
-    "away": "Juventus",
+    "away": "Fiorentina",
     "homeCrest": "",
-    "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
+    "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
     "venue": "",
     "homeScore": null,
     "awayScore": null,
@@ -15157,14 +15157,14 @@ window.calendarData = [
     "time": "",
     "timeConfirmed": false,
     "startUtc": null,
-    "id": "espn-seriea-401912254",
-    "title": "TBD Home - TBD Away",
+    "id": "espn-seriea-401912259",
+    "title": "TBD Home - Juventus",
     "sport": "seriea",
     "loc": "Coppa Italia",
     "home": "TBD Home",
-    "away": "TBD Away",
+    "away": "Juventus",
     "homeCrest": "",
-    "awayCrest": "",
+    "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
     "venue": "",
     "homeScore": null,
     "awayScore": null,
@@ -20414,60 +20414,60 @@ window.standingsData = {
 
 window.calendarMeta = {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-16T18:58:51.291808+00:00",
+  "generatedAt": "2026-12-17T01:26:55.837290+00:00",
   "timezone": "Europe/Rome",
   "footballSeason": "2026/27",
   "sources": {
     "seriea": {
       "status": "ok",
-      "updatedAt": "2026-12-16T18:58:51.291808+00:00"
+      "updatedAt": "2026-12-17T01:26:55.837290+00:00"
     },
     "champions": {
       "status": "ok",
-      "updatedAt": "2026-12-16T18:58:51.291808+00:00"
+      "updatedAt": "2026-12-17T01:26:55.837290+00:00"
     },
     "nfl": {
       "status": "ok",
-      "updatedAt": "2026-12-16T18:58:51.291808+00:00",
+      "updatedAt": "2026-12-17T01:26:55.837290+00:00",
       "season": 2026
     },
     "f1": {
       "status": "ok",
-      "updatedAt": "2026-12-16T18:58:51.291808+00:00"
+      "updatedAt": "2026-12-17T01:26:55.837290+00:00"
     },
     "nazionale": {
       "status": "ok",
-      "updatedAt": "2026-12-16T18:58:51.291808+00:00"
+      "updatedAt": "2026-12-17T01:26:55.837290+00:00"
     },
     "coppa": {
       "status": "ok",
-      "updatedAt": "2026-12-16T18:58:51.291808+00:00"
+      "updatedAt": "2026-12-17T01:26:55.837290+00:00"
     },
     "supercoppa": {
       "status": "ok",
-      "updatedAt": "2026-12-16T18:58:51.291808+00:00"
+      "updatedAt": "2026-12-17T01:26:55.837290+00:00"
     },
     "standings_seriea": {
       "status": "ok",
-      "updatedAt": "2026-12-16T18:58:51.291808+00:00"
+      "updatedAt": "2026-12-17T01:26:55.837290+00:00"
     },
     "standings_champions": {
       "status": "ok",
-      "updatedAt": "2026-12-16T18:58:51.291808+00:00"
+      "updatedAt": "2026-12-17T01:26:55.837290+00:00"
     },
     "standings_f1_drivers": {
       "status": "ok",
-      "updatedAt": "2026-12-16T18:58:51.291808+00:00",
+      "updatedAt": "2026-12-17T01:26:55.837290+00:00",
       "season": 2026
     },
     "standings_f1_constructors": {
       "status": "ok",
-      "updatedAt": "2026-12-16T18:58:51.291808+00:00",
+      "updatedAt": "2026-12-17T01:26:55.837290+00:00",
       "season": 2026
     },
     "standings_nfl": {
       "status": "ok",
-      "updatedAt": "2026-12-16T18:58:51.291808+00:00",
+      "updatedAt": "2026-12-17T01:26:55.837290+00:00",
       "season": 2026
     }
   },
