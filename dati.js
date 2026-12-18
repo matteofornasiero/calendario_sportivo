@@ -11469,9 +11469,9 @@ window.calendarData = [
     "homeCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
     "awayCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
     "venue": "SoFi Stadium, Inglewood",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "IN_PLAY",
+    "homeScore": "21",
+    "awayScore": "31",
+    "status": "FINISHED",
     "isTop": false
   },
   {
@@ -19522,7 +19522,7 @@ window.standingsData = {
           "ties": 0,
           "pct": ".154",
           "diff": -110,
-          "seed": 15,
+          "seed": 14,
           "div": "AFC South",
           "conf": "AFC",
           "pos": 4
@@ -19572,11 +19572,11 @@ window.standingsData = {
           "name": "Los Angeles Chargers",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
           "wins": 2,
-          "losses": 11,
+          "losses": 12,
           "ties": 0,
-          "pct": ".154",
-          "diff": -108,
-          "seed": 14,
+          "pct": ".143",
+          "diff": -118,
+          "seed": 15,
           "div": "AFC West",
           "conf": "AFC",
           "pos": 4
@@ -19748,11 +19748,11 @@ window.standingsData = {
         {
           "name": "San Francisco 49ers",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
-          "wins": 12,
+          "wins": 13,
           "losses": 1,
           "ties": 0,
-          "pct": ".923",
-          "diff": 138,
+          "pct": ".929",
+          "diff": 148,
           "seed": 1,
           "div": "NFC West",
           "conf": "NFC",
@@ -19971,19 +19971,6 @@ window.standingsData = {
           "pos": 3
         },
         {
-          "name": "Los Angeles Chargers",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
-          "wins": 2,
-          "losses": 11,
-          "ties": 0,
-          "pct": ".154",
-          "diff": -108,
-          "seed": 14,
-          "div": "AFC West",
-          "conf": "AFC",
-          "pos": 4
-        },
-        {
           "name": "Tennessee Titans",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png",
           "wins": 2,
@@ -19991,8 +19978,21 @@ window.standingsData = {
           "ties": 0,
           "pct": ".154",
           "diff": -110,
-          "seed": 15,
+          "seed": 14,
           "div": "AFC South",
+          "conf": "AFC",
+          "pos": 4
+        },
+        {
+          "name": "Los Angeles Chargers",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
+          "wins": 2,
+          "losses": 12,
+          "ties": 0,
+          "pct": ".143",
+          "diff": -118,
+          "seed": 15,
+          "div": "AFC West",
           "conf": "AFC",
           "pos": 4
         },
@@ -20014,11 +20014,11 @@ window.standingsData = {
         {
           "name": "San Francisco 49ers",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
-          "wins": 12,
+          "wins": 13,
           "losses": 1,
           "ties": 0,
-          "pct": ".923",
-          "diff": 138,
+          "pct": ".929",
+          "diff": 148,
           "seed": 1,
           "div": "NFC West",
           "conf": "NFC",
@@ -20319,11 +20319,11 @@ window.standingsData = {
         {
           "name": "San Francisco 49ers",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
-          "wins": 12,
+          "wins": 13,
           "losses": 1,
           "ties": 0,
-          "pct": ".923",
-          "diff": 138,
+          "pct": ".929",
+          "diff": 148,
           "seed": 1,
           "div": "NFC West",
           "conf": "NFC",
@@ -20414,60 +20414,60 @@ window.standingsData = {
 
 window.calendarMeta = {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-18T01:31:32.438427+00:00",
+  "generatedAt": "2026-12-18T08:25:24.986341+00:00",
   "timezone": "Europe/Rome",
   "footballSeason": "2026/27",
   "sources": {
     "seriea": {
       "status": "ok",
-      "updatedAt": "2026-12-18T01:31:32.438427+00:00"
+      "updatedAt": "2026-12-18T08:25:24.986341+00:00"
     },
     "champions": {
       "status": "ok",
-      "updatedAt": "2026-12-18T01:31:32.438427+00:00"
+      "updatedAt": "2026-12-18T08:25:24.986341+00:00"
     },
     "nfl": {
       "status": "ok",
-      "updatedAt": "2026-12-18T01:31:32.438427+00:00",
+      "updatedAt": "2026-12-18T08:25:24.986341+00:00",
       "season": 2026
     },
     "f1": {
       "status": "ok",
-      "updatedAt": "2026-12-18T01:31:32.438427+00:00"
+      "updatedAt": "2026-12-18T08:25:24.986341+00:00"
     },
     "nazionale": {
       "status": "ok",
-      "updatedAt": "2026-12-18T01:31:32.438427+00:00"
+      "updatedAt": "2026-12-18T08:25:24.986341+00:00"
     },
     "coppa": {
       "status": "ok",
-      "updatedAt": "2026-12-18T01:31:32.438427+00:00"
+      "updatedAt": "2026-12-18T08:25:24.986341+00:00"
     },
     "supercoppa": {
       "status": "ok",
-      "updatedAt": "2026-12-18T01:31:32.438427+00:00"
+      "updatedAt": "2026-12-18T08:25:24.986341+00:00"
     },
     "standings_seriea": {
       "status": "ok",
-      "updatedAt": "2026-12-18T01:31:32.438427+00:00"
+      "updatedAt": "2026-12-18T08:25:24.986341+00:00"
     },
     "standings_champions": {
       "status": "ok",
-      "updatedAt": "2026-12-18T01:31:32.438427+00:00"
+      "updatedAt": "2026-12-18T08:25:24.986341+00:00"
     },
     "standings_f1_drivers": {
       "status": "ok",
-      "updatedAt": "2026-12-18T01:31:32.438427+00:00",
+      "updatedAt": "2026-12-18T08:25:24.986341+00:00",
       "season": 2026
     },
     "standings_f1_constructors": {
       "status": "ok",
-      "updatedAt": "2026-12-18T01:31:32.438427+00:00",
+      "updatedAt": "2026-12-18T08:25:24.986341+00:00",
       "season": 2026
     },
     "standings_nfl": {
       "status": "ok",
-      "updatedAt": "2026-12-18T01:31:32.438427+00:00",
+      "updatedAt": "2026-12-18T08:25:24.986341+00:00",
       "season": 2026
     }
   },
