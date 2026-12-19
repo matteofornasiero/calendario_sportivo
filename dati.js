@@ -11548,9 +11548,9 @@ window.calendarData = [
     "homeCrest": "https://crests.football-data.org/98.png",
     "awayCrest": "https://crests.football-data.org/7397.png",
     "venue": "",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "IN_PLAY",
+    "homeScore": 1,
+    "awayScore": 1,
+    "status": "FINISHED",
     "matchday": 16,
     "isTop": false
   },
@@ -11568,9 +11568,9 @@ window.calendarData = [
     "homeCrest": "https://crests.football-data.org/100.png",
     "awayCrest": "https://crests.football-data.org/109.png",
     "venue": "",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "TIMED",
+    "homeScore": 0,
+    "awayScore": 3,
+    "status": "FINISHED",
     "matchday": 16,
     "isTop": false
   },
@@ -11590,7 +11590,7 @@ window.calendarData = [
     "venue": "Lincoln Financial Field, Philadelphia",
     "homeScore": null,
     "awayScore": null,
-    "status": "SCHEDULED",
+    "status": "IN_PLAY",
     "isTop": false
   },
   {
@@ -18526,12 +18526,12 @@ window.standingsData = {
       "pos": 4,
       "name": "Roma",
       "crest": "https://crests.football-data.org/100.png",
-      "played": 15,
+      "played": 16,
       "won": 10,
       "draw": 3,
-      "lost": 2,
+      "lost": 3,
       "points": 33,
-      "diff": 27
+      "diff": 24
     },
     {
       "pos": 5,
@@ -18546,6 +18546,17 @@ window.standingsData = {
     },
     {
       "pos": 6,
+      "name": "Juventus",
+      "crest": "https://crests.football-data.org/109.png",
+      "played": 16,
+      "won": 8,
+      "draw": 3,
+      "lost": 5,
+      "points": 27,
+      "diff": 10
+    },
+    {
+      "pos": 7,
       "name": "Frosinone",
       "crest": "https://crests.football-data.org/470.png",
       "played": 16,
@@ -18554,17 +18565,6 @@ window.standingsData = {
       "lost": 5,
       "points": 27,
       "diff": 5
-    },
-    {
-      "pos": 7,
-      "name": "Juventus",
-      "crest": "https://crests.football-data.org/109.png",
-      "played": 15,
-      "won": 7,
-      "draw": 3,
-      "lost": 5,
-      "points": 24,
-      "diff": 7
     },
     {
       "pos": 8,
@@ -20414,60 +20414,60 @@ window.standingsData = {
 
 window.calendarMeta = {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-19T18:32:15.390888+00:00",
+  "generatedAt": "2026-12-19T23:09:17.771566+00:00",
   "timezone": "Europe/Rome",
   "footballSeason": "2026/27",
   "sources": {
     "seriea": {
       "status": "ok",
-      "updatedAt": "2026-12-19T18:32:15.390888+00:00"
+      "updatedAt": "2026-12-19T23:09:17.771566+00:00"
     },
     "champions": {
       "status": "ok",
-      "updatedAt": "2026-12-19T18:32:15.390888+00:00"
+      "updatedAt": "2026-12-19T23:09:17.771566+00:00"
     },
     "nfl": {
       "status": "ok",
-      "updatedAt": "2026-12-19T18:32:15.390888+00:00",
+      "updatedAt": "2026-12-19T23:09:17.771566+00:00",
       "season": 2026
     },
     "f1": {
       "status": "ok",
-      "updatedAt": "2026-12-19T18:32:15.390888+00:00"
+      "updatedAt": "2026-12-19T23:09:17.771566+00:00"
     },
     "nazionale": {
       "status": "ok",
-      "updatedAt": "2026-12-19T18:32:15.390888+00:00"
+      "updatedAt": "2026-12-19T23:09:17.771566+00:00"
     },
     "coppa": {
       "status": "ok",
-      "updatedAt": "2026-12-19T18:32:15.390888+00:00"
+      "updatedAt": "2026-12-19T23:09:17.771566+00:00"
     },
     "supercoppa": {
       "status": "ok",
-      "updatedAt": "2026-12-19T18:32:15.390888+00:00"
+      "updatedAt": "2026-12-19T23:09:17.771566+00:00"
     },
     "standings_seriea": {
       "status": "ok",
-      "updatedAt": "2026-12-19T18:32:15.390888+00:00"
+      "updatedAt": "2026-12-19T23:09:17.771566+00:00"
     },
     "standings_champions": {
       "status": "ok",
-      "updatedAt": "2026-12-19T18:32:15.390888+00:00"
+      "updatedAt": "2026-12-19T23:09:17.771566+00:00"
     },
     "standings_f1_drivers": {
       "status": "ok",
-      "updatedAt": "2026-12-19T18:32:15.390888+00:00",
+      "updatedAt": "2026-12-19T23:09:17.771566+00:00",
       "season": 2026
     },
     "standings_f1_constructors": {
       "status": "ok",
-      "updatedAt": "2026-12-19T18:32:15.390888+00:00",
+      "updatedAt": "2026-12-19T23:09:17.771566+00:00",
       "season": 2026
     },
     "standings_nfl": {
       "status": "ok",
-      "updatedAt": "2026-12-19T18:32:15.390888+00:00",
+      "updatedAt": "2026-12-19T23:09:17.771566+00:00",
       "season": 2026
     }
   },
