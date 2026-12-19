@@ -11508,9 +11508,9 @@ window.calendarData = [
     "homeCrest": "https://crests.football-data.org/5890.png",
     "awayCrest": "https://crests.football-data.org/108.png",
     "venue": "",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "IN_PLAY",
+    "homeScore": 1,
+    "awayScore": 5,
+    "status": "FINISHED",
     "matchday": 16,
     "isTop": false
   },
@@ -18509,7 +18509,7 @@ window.standingsData = {
       "draw": 4,
       "lost": 1,
       "points": 37,
-      "diff": 22
+      "diff": 23
     },
     {
       "pos": 3,
@@ -18652,7 +18652,7 @@ window.standingsData = {
       "draw": 1,
       "lost": 11,
       "points": 13,
-      "diff": -17
+      "diff": -18
     },
     {
       "pos": 16,
@@ -20414,60 +20414,60 @@ window.standingsData = {
 
 window.calendarMeta = {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-18T20:37:59.341085+00:00",
+  "generatedAt": "2026-12-19T01:23:37.058256+00:00",
   "timezone": "Europe/Rome",
   "footballSeason": "2026/27",
   "sources": {
     "seriea": {
       "status": "ok",
-      "updatedAt": "2026-12-18T20:37:59.341085+00:00"
+      "updatedAt": "2026-12-19T01:23:37.058256+00:00"
     },
     "champions": {
       "status": "ok",
-      "updatedAt": "2026-12-18T20:37:59.341085+00:00"
+      "updatedAt": "2026-12-19T01:23:37.058256+00:00"
     },
     "nfl": {
       "status": "ok",
-      "updatedAt": "2026-12-18T20:37:59.341085+00:00",
+      "updatedAt": "2026-12-19T01:23:37.058256+00:00",
       "season": 2026
     },
     "f1": {
       "status": "ok",
-      "updatedAt": "2026-12-18T20:37:59.341085+00:00"
+      "updatedAt": "2026-12-19T01:23:37.058256+00:00"
     },
     "nazionale": {
       "status": "ok",
-      "updatedAt": "2026-12-18T20:37:59.341085+00:00"
+      "updatedAt": "2026-12-19T01:23:37.058256+00:00"
     },
     "coppa": {
       "status": "ok",
-      "updatedAt": "2026-12-18T20:37:59.341085+00:00"
+      "updatedAt": "2026-12-19T01:23:37.058256+00:00"
     },
     "supercoppa": {
       "status": "ok",
-      "updatedAt": "2026-12-18T20:37:59.341085+00:00"
+      "updatedAt": "2026-12-19T01:23:37.058256+00:00"
     },
     "standings_seriea": {
       "status": "ok",
-      "updatedAt": "2026-12-18T20:37:59.341085+00:00"
+      "updatedAt": "2026-12-19T01:23:37.058256+00:00"
     },
     "standings_champions": {
       "status": "ok",
-      "updatedAt": "2026-12-18T20:37:59.341085+00:00"
+      "updatedAt": "2026-12-19T01:23:37.058256+00:00"
     },
     "standings_f1_drivers": {
       "status": "ok",
-      "updatedAt": "2026-12-18T20:37:59.341085+00:00",
+      "updatedAt": "2026-12-19T01:23:37.058256+00:00",
       "season": 2026
     },
     "standings_f1_constructors": {
       "status": "ok",
-      "updatedAt": "2026-12-18T20:37:59.341085+00:00",
+      "updatedAt": "2026-12-19T01:23:37.058256+00:00",
       "season": 2026
     },
     "standings_nfl": {
       "status": "ok",
-      "updatedAt": "2026-12-18T20:37:59.341085+00:00",
+      "updatedAt": "2026-12-19T01:23:37.058256+00:00",
       "season": 2026
     }
   },
