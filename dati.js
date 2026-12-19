@@ -11528,9 +11528,9 @@ window.calendarData = [
     "homeCrest": "https://crests.football-data.org/471.png",
     "awayCrest": "https://crests.football-data.org/112.png",
     "venue": "",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "IN_PLAY",
+    "homeScore": 4,
+    "awayScore": 1,
+    "status": "FINISHED",
     "matchday": 16,
     "isTop": false
   },
@@ -11550,7 +11550,7 @@ window.calendarData = [
     "venue": "",
     "homeScore": null,
     "awayScore": null,
-    "status": "TIMED",
+    "status": "IN_PLAY",
     "matchday": 16,
     "isTop": false
   },
@@ -18515,11 +18515,11 @@ window.standingsData = {
       "pos": 3,
       "name": "Milan",
       "crest": "https://crests.football-data.org/98.png",
-      "played": 15,
+      "played": 16,
       "won": 10,
-      "draw": 4,
+      "draw": 5,
       "lost": 1,
-      "points": 34,
+      "points": 35,
       "diff": 16
     },
     {
@@ -18537,11 +18537,11 @@ window.standingsData = {
       "pos": 5,
       "name": "Como 1907",
       "crest": "https://crests.football-data.org/7397.png",
-      "played": 15,
+      "played": 16,
       "won": 10,
-      "draw": 2,
+      "draw": 3,
       "lost": 3,
-      "points": 32,
+      "points": 33,
       "diff": 12
     },
     {
@@ -18648,11 +18648,11 @@ window.standingsData = {
       "name": "Sassuolo",
       "crest": "https://crests.football-data.org/471.png",
       "played": 16,
-      "won": 3,
-      "draw": 4,
+      "won": 4,
+      "draw": 3,
       "lost": 9,
-      "points": 13,
-      "diff": -15
+      "points": 15,
+      "diff": -12
     },
     {
       "pos": 16,
@@ -18678,17 +18678,6 @@ window.standingsData = {
     },
     {
       "pos": 18,
-      "name": "Parma",
-      "crest": "https://crests.football-data.org/112.png",
-      "played": 16,
-      "won": 3,
-      "draw": 3,
-      "lost": 10,
-      "points": 12,
-      "diff": -15
-    },
-    {
-      "pos": 19,
       "name": "Venezia FC",
       "crest": "https://crests.football-data.org/454.png",
       "played": 15,
@@ -18697,6 +18686,17 @@ window.standingsData = {
       "lost": 10,
       "points": 11,
       "diff": -16
+    },
+    {
+      "pos": 19,
+      "name": "Parma",
+      "crest": "https://crests.football-data.org/112.png",
+      "played": 16,
+      "won": 3,
+      "draw": 2,
+      "lost": 11,
+      "points": 11,
+      "diff": -18
     },
     {
       "pos": 20,
@@ -20414,60 +20414,60 @@ window.standingsData = {
 
 window.calendarMeta = {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-19T14:16:58.265414+00:00",
+  "generatedAt": "2026-12-19T18:32:15.390888+00:00",
   "timezone": "Europe/Rome",
   "footballSeason": "2026/27",
   "sources": {
     "seriea": {
       "status": "ok",
-      "updatedAt": "2026-12-19T14:16:58.265414+00:00"
+      "updatedAt": "2026-12-19T18:32:15.390888+00:00"
     },
     "champions": {
       "status": "ok",
-      "updatedAt": "2026-12-19T14:16:58.265414+00:00"
+      "updatedAt": "2026-12-19T18:32:15.390888+00:00"
     },
     "nfl": {
       "status": "ok",
-      "updatedAt": "2026-12-19T14:16:58.265414+00:00",
+      "updatedAt": "2026-12-19T18:32:15.390888+00:00",
       "season": 2026
     },
     "f1": {
       "status": "ok",
-      "updatedAt": "2026-12-19T14:16:58.265414+00:00"
+      "updatedAt": "2026-12-19T18:32:15.390888+00:00"
     },
     "nazionale": {
       "status": "ok",
-      "updatedAt": "2026-12-19T14:16:58.265414+00:00"
+      "updatedAt": "2026-12-19T18:32:15.390888+00:00"
     },
     "coppa": {
       "status": "ok",
-      "updatedAt": "2026-12-19T14:16:58.265414+00:00"
+      "updatedAt": "2026-12-19T18:32:15.390888+00:00"
     },
     "supercoppa": {
       "status": "ok",
-      "updatedAt": "2026-12-19T14:16:58.265414+00:00"
+      "updatedAt": "2026-12-19T18:32:15.390888+00:00"
     },
     "standings_seriea": {
       "status": "ok",
-      "updatedAt": "2026-12-19T14:16:58.265414+00:00"
+      "updatedAt": "2026-12-19T18:32:15.390888+00:00"
     },
     "standings_champions": {
       "status": "ok",
-      "updatedAt": "2026-12-19T14:16:58.265414+00:00"
+      "updatedAt": "2026-12-19T18:32:15.390888+00:00"
     },
     "standings_f1_drivers": {
       "status": "ok",
-      "updatedAt": "2026-12-19T14:16:58.265414+00:00",
+      "updatedAt": "2026-12-19T18:32:15.390888+00:00",
       "season": 2026
     },
     "standings_f1_constructors": {
       "status": "ok",
-      "updatedAt": "2026-12-19T14:16:58.265414+00:00",
+      "updatedAt": "2026-12-19T18:32:15.390888+00:00",
       "season": 2026
     },
     "standings_nfl": {
       "status": "ok",
-      "updatedAt": "2026-12-19T14:16:58.265414+00:00",
+      "updatedAt": "2026-12-19T18:32:15.390888+00:00",
       "season": 2026
     }
   },
