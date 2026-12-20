@@ -11588,9 +11588,9 @@ window.calendarData = [
     "homeCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
     "awayCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
     "venue": "Lincoln Financial Field, Philadelphia",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "IN_PLAY",
+    "homeScore": "17",
+    "awayScore": "25",
+    "status": "FINISHED",
     "isTop": false
   },
   {
@@ -11607,9 +11607,9 @@ window.calendarData = [
     "homeCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
     "awayCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
     "venue": "Highmark Stadium, Orchard Park",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "SCHEDULED",
+    "homeScore": "34",
+    "awayScore": "28",
+    "status": "FINISHED",
     "isTop": false
   },
   {
@@ -19370,11 +19370,11 @@ window.standingsData = {
         {
           "name": "Buffalo Bills",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
-          "wins": 11,
+          "wins": 12,
           "losses": 2,
           "ties": 0,
-          "pct": ".846",
-          "diff": 109,
+          "pct": ".857",
+          "diff": 115,
           "seed": 1,
           "div": "AFC East",
           "conf": "AFC",
@@ -19626,10 +19626,10 @@ window.standingsData = {
           "name": "Philadelphia Eagles",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
           "wins": 4,
-          "losses": 9,
+          "losses": 10,
           "ties": 0,
-          "pct": ".308",
-          "diff": -97,
+          "pct": ".286",
+          "diff": -105,
           "seed": 14,
           "div": "NFC East",
           "conf": "NFC",
@@ -19641,10 +19641,10 @@ window.standingsData = {
           "name": "Chicago Bears",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
           "wins": 11,
-          "losses": 2,
+          "losses": 3,
           "ties": 0,
-          "pct": ".846",
-          "diff": 93,
+          "pct": ".786",
+          "diff": 87,
           "seed": 2,
           "div": "NFC North",
           "conf": "NFC",
@@ -19761,11 +19761,11 @@ window.standingsData = {
         {
           "name": "Seattle Seahawks",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
-          "wins": 8,
+          "wins": 9,
           "losses": 5,
           "ties": 0,
-          "pct": ".615",
-          "diff": 99,
+          "pct": ".643",
+          "diff": 107,
           "seed": 7,
           "div": "NFC West",
           "conf": "NFC",
@@ -19804,11 +19804,11 @@ window.standingsData = {
         {
           "name": "Buffalo Bills",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
-          "wins": 11,
+          "wins": 12,
           "losses": 2,
           "ties": 0,
-          "pct": ".846",
-          "diff": 109,
+          "pct": ".857",
+          "diff": 115,
           "seed": 1,
           "div": "AFC East",
           "conf": "AFC",
@@ -20028,10 +20028,10 @@ window.standingsData = {
           "name": "Chicago Bears",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
           "wins": 11,
-          "losses": 2,
+          "losses": 3,
           "ties": 0,
-          "pct": ".846",
-          "diff": 93,
+          "pct": ".786",
+          "diff": 87,
           "seed": 2,
           "div": "NFC North",
           "conf": "NFC",
@@ -20092,11 +20092,11 @@ window.standingsData = {
         {
           "name": "Seattle Seahawks",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
-          "wins": 8,
+          "wins": 9,
           "losses": 5,
           "ties": 0,
-          "pct": ".615",
-          "diff": 99,
+          "pct": ".643",
+          "diff": 107,
           "seed": 7,
           "div": "NFC West",
           "conf": "NFC",
@@ -20184,10 +20184,10 @@ window.standingsData = {
           "name": "Philadelphia Eagles",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
           "wins": 4,
-          "losses": 9,
+          "losses": 10,
           "ties": 0,
-          "pct": ".308",
-          "diff": -97,
+          "pct": ".286",
+          "diff": -105,
           "seed": 14,
           "div": "NFC East",
           "conf": "NFC",
@@ -20226,11 +20226,11 @@ window.standingsData = {
         {
           "name": "Buffalo Bills",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
-          "wins": 11,
+          "wins": 12,
           "losses": 2,
           "ties": 0,
-          "pct": ".846",
-          "diff": 109,
+          "pct": ".857",
+          "diff": 115,
           "seed": 1,
           "div": "AFC East",
           "conf": "AFC",
@@ -20333,10 +20333,10 @@ window.standingsData = {
           "name": "Chicago Bears",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
           "wins": 11,
-          "losses": 2,
+          "losses": 3,
           "ties": 0,
-          "pct": ".846",
-          "diff": 93,
+          "pct": ".786",
+          "diff": 87,
           "seed": 2,
           "div": "NFC North",
           "conf": "NFC",
@@ -20397,11 +20397,11 @@ window.standingsData = {
         {
           "name": "Seattle Seahawks",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
-          "wins": 8,
+          "wins": 9,
           "losses": 5,
           "ties": 0,
-          "pct": ".615",
-          "diff": 99,
+          "pct": ".643",
+          "diff": 107,
           "seed": 7,
           "div": "NFC West",
           "conf": "NFC",
@@ -20414,60 +20414,60 @@ window.standingsData = {
 
 window.calendarMeta = {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-19T23:09:17.771566+00:00",
+  "generatedAt": "2026-12-20T05:14:23.184968+00:00",
   "timezone": "Europe/Rome",
   "footballSeason": "2026/27",
   "sources": {
     "seriea": {
       "status": "ok",
-      "updatedAt": "2026-12-19T23:09:17.771566+00:00"
+      "updatedAt": "2026-12-20T05:14:23.184968+00:00"
     },
     "champions": {
       "status": "ok",
-      "updatedAt": "2026-12-19T23:09:17.771566+00:00"
+      "updatedAt": "2026-12-20T05:14:23.184968+00:00"
     },
     "nfl": {
       "status": "ok",
-      "updatedAt": "2026-12-19T23:09:17.771566+00:00",
+      "updatedAt": "2026-12-20T05:14:23.184968+00:00",
       "season": 2026
     },
     "f1": {
       "status": "ok",
-      "updatedAt": "2026-12-19T23:09:17.771566+00:00"
+      "updatedAt": "2026-12-20T05:14:23.184968+00:00"
     },
     "nazionale": {
       "status": "ok",
-      "updatedAt": "2026-12-19T23:09:17.771566+00:00"
+      "updatedAt": "2026-12-20T05:14:23.184968+00:00"
     },
     "coppa": {
       "status": "ok",
-      "updatedAt": "2026-12-19T23:09:17.771566+00:00"
+      "updatedAt": "2026-12-20T05:14:23.184968+00:00"
     },
     "supercoppa": {
       "status": "ok",
-      "updatedAt": "2026-12-19T23:09:17.771566+00:00"
+      "updatedAt": "2026-12-20T05:14:23.184968+00:00"
     },
     "standings_seriea": {
       "status": "ok",
-      "updatedAt": "2026-12-19T23:09:17.771566+00:00"
+      "updatedAt": "2026-12-20T05:14:23.184968+00:00"
     },
     "standings_champions": {
       "status": "ok",
-      "updatedAt": "2026-12-19T23:09:17.771566+00:00"
+      "updatedAt": "2026-12-20T05:14:23.184968+00:00"
     },
     "standings_f1_drivers": {
       "status": "ok",
-      "updatedAt": "2026-12-19T23:09:17.771566+00:00",
+      "updatedAt": "2026-12-20T05:14:23.184968+00:00",
       "season": 2026
     },
     "standings_f1_constructors": {
       "status": "ok",
-      "updatedAt": "2026-12-19T23:09:17.771566+00:00",
+      "updatedAt": "2026-12-20T05:14:23.184968+00:00",
       "season": 2026
     },
     "standings_nfl": {
       "status": "ok",
-      "updatedAt": "2026-12-19T23:09:17.771566+00:00",
+      "updatedAt": "2026-12-20T05:14:23.184968+00:00",
       "season": 2026
     }
   },
