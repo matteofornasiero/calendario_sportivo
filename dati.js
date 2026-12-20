@@ -11528,9 +11528,9 @@ window.calendarData = [
     "homeCrest": "https://crests.football-data.org/471.png",
     "awayCrest": "https://crests.football-data.org/112.png",
     "venue": "",
-    "homeScore": 4,
-    "awayScore": 1,
-    "status": "FINISHED",
+    "homeScore": null,
+    "awayScore": null,
+    "status": "TIMED",
     "matchday": 16,
     "isTop": false
   },
@@ -11548,9 +11548,9 @@ window.calendarData = [
     "homeCrest": "https://crests.football-data.org/98.png",
     "awayCrest": "https://crests.football-data.org/7397.png",
     "venue": "",
-    "homeScore": 1,
-    "awayScore": 1,
-    "status": "FINISHED",
+    "homeScore": null,
+    "awayScore": null,
+    "status": "TIMED",
     "matchday": 16,
     "isTop": false
   },
@@ -11568,9 +11568,9 @@ window.calendarData = [
     "homeCrest": "https://crests.football-data.org/100.png",
     "awayCrest": "https://crests.football-data.org/109.png",
     "venue": "",
-    "homeScore": 0,
-    "awayScore": 3,
-    "status": "FINISHED",
+    "homeScore": null,
+    "awayScore": null,
+    "status": "TIMED",
     "matchday": 16,
     "isTop": false
   },
@@ -11628,7 +11628,7 @@ window.calendarData = [
     "venue": "",
     "homeScore": null,
     "awayScore": null,
-    "status": "IN_PLAY",
+    "status": "TIMED",
     "matchday": 16,
     "isTop": false
   },
@@ -11708,7 +11708,7 @@ window.calendarData = [
     "venue": "Northwest Stadium, Landover",
     "homeScore": null,
     "awayScore": null,
-    "status": "SCHEDULED",
+    "status": "IN_PLAY",
     "isTop": false
   },
   {
@@ -11727,7 +11727,7 @@ window.calendarData = [
     "venue": "Acrisure Stadium, Pittsburgh",
     "homeScore": null,
     "awayScore": null,
-    "status": "SCHEDULED",
+    "status": "IN_PLAY",
     "isTop": false
   },
   {
@@ -11746,7 +11746,7 @@ window.calendarData = [
     "venue": "Bank of America Stadium, Charlotte",
     "homeScore": null,
     "awayScore": null,
-    "status": "SCHEDULED",
+    "status": "IN_PLAY",
     "isTop": false
   },
   {
@@ -11765,7 +11765,7 @@ window.calendarData = [
     "venue": "MetLife Stadium, East Rutherford",
     "homeScore": null,
     "awayScore": null,
-    "status": "SCHEDULED",
+    "status": "IN_PLAY",
     "isTop": false
   },
   {
@@ -11784,7 +11784,7 @@ window.calendarData = [
     "venue": "Nissan Stadium, Nashville",
     "homeScore": null,
     "awayScore": null,
-    "status": "SCHEDULED",
+    "status": "IN_PLAY",
     "isTop": false
   },
   {
@@ -11803,7 +11803,7 @@ window.calendarData = [
     "venue": "Reliant Stadium, Houston",
     "homeScore": null,
     "awayScore": null,
-    "status": "SCHEDULED",
+    "status": "IN_PLAY",
     "isTop": false
   },
   {
@@ -11822,7 +11822,7 @@ window.calendarData = [
     "venue": "Lambeau Field, Green Bay",
     "homeScore": null,
     "awayScore": null,
-    "status": "SCHEDULED",
+    "status": "IN_PLAY",
     "isTop": false
   },
   {
@@ -11841,7 +11841,7 @@ window.calendarData = [
     "venue": "Raymond James Stadium, Tampa",
     "homeScore": null,
     "awayScore": null,
-    "status": "SCHEDULED",
+    "status": "IN_PLAY",
     "isTop": false
   },
   {
@@ -18568,23 +18568,23 @@ window.standingsData = {
     },
     {
       "pos": 8,
+      "name": "Bologna",
+      "crest": "https://crests.football-data.org/103.png",
+      "played": 16,
+      "won": 7,
+      "draw": 4,
+      "lost": 5,
+      "points": 25,
+      "diff": 4
+    },
+    {
+      "pos": 9,
       "name": "Atalanta",
       "crest": "https://crests.football-data.org/102.png",
       "played": 15,
       "won": 6,
       "draw": 4,
       "lost": 5,
-      "points": 22,
-      "diff": 1
-    },
-    {
-      "pos": 9,
-      "name": "Bologna",
-      "crest": "https://crests.football-data.org/103.png",
-      "played": 16,
-      "won": 6,
-      "draw": 4,
-      "lost": 6,
       "points": 22,
       "diff": 1
     },
@@ -18601,61 +18601,50 @@ window.standingsData = {
     },
     {
       "pos": 11,
-      "name": "Genoa",
-      "crest": "https://crests.football-data.org/107.png",
-      "played": 15,
+      "name": "Torino",
+      "crest": "https://crests.football-data.org/586.png",
+      "played": 16,
       "won": 5,
-      "draw": 2,
-      "lost": 8,
-      "points": 17,
-      "diff": -10
+      "draw": 4,
+      "lost": 7,
+      "points": 19,
+      "diff": -3
     },
     {
       "pos": 12,
-      "name": "Cagliari",
-      "crest": "https://crests.football-data.org/104.png",
-      "played": 15,
-      "won": 5,
-      "draw": 2,
-      "lost": 8,
-      "points": 17,
-      "diff": -10
+      "name": "Monza",
+      "crest": "https://crests.football-data.org/5911.png",
+      "played": 16,
+      "won": 6,
+      "draw": 1,
+      "lost": 9,
+      "points": 19,
+      "diff": -5
     },
     {
       "pos": 13,
-      "name": "Torino",
-      "crest": "https://crests.football-data.org/586.png",
-      "played": 15,
-      "won": 4,
-      "draw": 4,
-      "lost": 7,
-      "points": 16,
-      "diff": -4
+      "name": "Genoa",
+      "crest": "https://crests.football-data.org/107.png",
+      "played": 16,
+      "won": 5,
+      "draw": 2,
+      "lost": 9,
+      "points": 17,
+      "diff": -11
     },
     {
       "pos": 14,
-      "name": "Monza",
-      "crest": "https://crests.football-data.org/5911.png",
-      "played": 15,
+      "name": "Cagliari",
+      "crest": "https://crests.football-data.org/104.png",
+      "played": 16,
       "won": 5,
-      "draw": 1,
+      "draw": 2,
       "lost": 9,
-      "points": 16,
-      "diff": -6
+      "points": 17,
+      "diff": -11
     },
     {
       "pos": 15,
-      "name": "Fiorentina",
-      "crest": "https://crests.football-data.org/99.png",
-      "played": 16,
-      "won": 4,
-      "draw": 3,
-      "lost": 9,
-      "points": 15,
-      "diff": -10
-    },
-    {
-      "pos": 16,
       "name": "Sassuolo",
       "crest": "https://crests.football-data.org/471.png",
       "played": 16,
@@ -18666,7 +18655,7 @@ window.standingsData = {
       "diff": -12
     },
     {
-      "pos": 17,
+      "pos": 16,
       "name": "Lecce",
       "crest": "https://crests.football-data.org/5890.png",
       "played": 16,
@@ -18677,18 +18666,40 @@ window.standingsData = {
       "diff": -18
     },
     {
-      "pos": 18,
-      "name": "Venezia FC",
-      "crest": "https://crests.football-data.org/454.png",
-      "played": 15,
+      "pos": 17,
+      "name": "Fiorentina",
+      "crest": "https://crests.football-data.org/99.png",
+      "played": 16,
       "won": 3,
-      "draw": 2,
+      "draw": 3,
       "lost": 10,
-      "points": 11,
+      "points": 12,
+      "diff": -13
+    },
+    {
+      "pos": 18,
+      "name": "Udinese",
+      "crest": "https://crests.football-data.org/115.png",
+      "played": 16,
+      "won": 3,
+      "draw": 3,
+      "lost": 10,
+      "points": 12,
       "diff": -16
     },
     {
       "pos": 19,
+      "name": "Venezia FC",
+      "crest": "https://crests.football-data.org/454.png",
+      "played": 16,
+      "won": 3,
+      "draw": 2,
+      "lost": 11,
+      "points": 11,
+      "diff": -17
+    },
+    {
+      "pos": 20,
       "name": "Parma",
       "crest": "https://crests.football-data.org/112.png",
       "played": 16,
@@ -18697,17 +18708,6 @@ window.standingsData = {
       "lost": 11,
       "points": 11,
       "diff": -18
-    },
-    {
-      "pos": 20,
-      "name": "Udinese",
-      "crest": "https://crests.football-data.org/115.png",
-      "played": 15,
-      "won": 2,
-      "draw": 3,
-      "lost": 10,
-      "points": 9,
-      "diff": -17
     }
   ],
   "champions": [
@@ -20414,60 +20414,60 @@ window.standingsData = {
 
 window.calendarMeta = {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-20T12:32:36.707001+00:00",
+  "generatedAt": "2026-12-20T18:33:04.638393+00:00",
   "timezone": "Europe/Rome",
   "footballSeason": "2026/27",
   "sources": {
     "seriea": {
       "status": "ok",
-      "updatedAt": "2026-12-20T12:32:36.707001+00:00"
+      "updatedAt": "2026-12-20T18:33:04.638393+00:00"
     },
     "champions": {
       "status": "ok",
-      "updatedAt": "2026-12-20T12:32:36.707001+00:00"
+      "updatedAt": "2026-12-20T18:33:04.638393+00:00"
     },
     "nfl": {
       "status": "ok",
-      "updatedAt": "2026-12-20T12:32:36.707001+00:00",
+      "updatedAt": "2026-12-20T18:33:04.638393+00:00",
       "season": 2026
     },
     "f1": {
       "status": "ok",
-      "updatedAt": "2026-12-20T12:32:36.707001+00:00"
+      "updatedAt": "2026-12-20T18:33:04.638393+00:00"
     },
     "nazionale": {
       "status": "ok",
-      "updatedAt": "2026-12-20T12:32:36.707001+00:00"
+      "updatedAt": "2026-12-20T18:33:04.638393+00:00"
     },
     "coppa": {
       "status": "ok",
-      "updatedAt": "2026-12-20T12:32:36.707001+00:00"
+      "updatedAt": "2026-12-20T18:33:04.638393+00:00"
     },
     "supercoppa": {
       "status": "ok",
-      "updatedAt": "2026-12-20T12:32:36.707001+00:00"
+      "updatedAt": "2026-12-20T18:33:04.638393+00:00"
     },
     "standings_seriea": {
       "status": "ok",
-      "updatedAt": "2026-12-20T12:32:36.707001+00:00"
+      "updatedAt": "2026-12-20T18:33:04.638393+00:00"
     },
     "standings_champions": {
       "status": "ok",
-      "updatedAt": "2026-12-20T12:32:36.707001+00:00"
+      "updatedAt": "2026-12-20T18:33:04.638393+00:00"
     },
     "standings_f1_drivers": {
       "status": "ok",
-      "updatedAt": "2026-12-20T12:32:36.707001+00:00",
+      "updatedAt": "2026-12-20T18:33:04.638393+00:00",
       "season": 2026
     },
     "standings_f1_constructors": {
       "status": "ok",
-      "updatedAt": "2026-12-20T12:32:36.707001+00:00",
+      "updatedAt": "2026-12-20T18:33:04.638393+00:00",
       "season": 2026
     },
     "standings_nfl": {
       "status": "ok",
-      "updatedAt": "2026-12-20T12:32:36.707001+00:00",
+      "updatedAt": "2026-12-20T18:33:04.638393+00:00",
       "season": 2026
     }
   },
