@@ -11975,7 +11975,7 @@ window.calendarData = [
     "venue": "San Siro, Milano",
     "homeScore": null,
     "awayScore": null,
-    "status": "SCHEDULED",
+    "status": "IN_PLAY",
     "isTop": false
   },
   {
@@ -12402,6 +12402,44 @@ window.calendarData = [
     "isTop": false
   },
   {
+    "date": "2027-01-02",
+    "time": "22:30",
+    "timeConfirmed": true,
+    "startUtc": "2027-01-02T21:30:00+00:00",
+    "id": "espn-nfl-401873160",
+    "title": "WSH @ JAX",
+    "sport": "nfl",
+    "loc": "Week 17",
+    "home": "Jacksonville Jaguars",
+    "away": "Washington Commanders",
+    "homeCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
+    "awayCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
+    "venue": "EverBank Stadium, Jacksonville",
+    "homeScore": null,
+    "awayScore": null,
+    "status": "SCHEDULED",
+    "isTop": false
+  },
+  {
+    "date": "2027-01-03",
+    "time": "02:00",
+    "timeConfirmed": true,
+    "startUtc": "2027-01-03T01:00:00+00:00",
+    "id": "espn-nfl-401873158",
+    "title": "KC @ LAC",
+    "sport": "nfl",
+    "loc": "Week 17",
+    "home": "Los Angeles Chargers",
+    "away": "Kansas City Chiefs",
+    "homeCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
+    "awayCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
+    "venue": "SoFi Stadium, Inglewood",
+    "homeScore": null,
+    "awayScore": null,
+    "status": "SCHEDULED",
+    "isTop": false
+  },
+  {
     "date": "2027-01-03",
     "time": "12:30",
     "timeConfirmed": true,
@@ -12514,6 +12552,25 @@ window.calendarData = [
     "homeCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
     "awayCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png",
     "venue": "Huntington Bank Field, Cleveland",
+    "homeScore": null,
+    "awayScore": null,
+    "status": "SCHEDULED",
+    "isTop": false
+  },
+  {
+    "date": "2027-01-03",
+    "time": "19:00",
+    "timeConfirmed": true,
+    "startUtc": "2027-01-03T18:00:00+00:00",
+    "id": "espn-nfl-401873159",
+    "title": "LAR @ TB",
+    "sport": "nfl",
+    "loc": "Week 17",
+    "home": "Tampa Bay Buccaneers",
+    "away": "Los Angeles Rams",
+    "homeCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
+    "awayCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
+    "venue": "Raymond James Stadium, Tampa",
     "homeScore": null,
     "awayScore": null,
     "status": "SCHEDULED",
@@ -12674,85 +12731,9 @@ window.calendarData = [
   },
   {
     "date": "2027-01-03",
-    "time": "",
-    "timeConfirmed": false,
-    "startUtc": null,
-    "id": "espn-nfl-401873157",
-    "title": "DEN @ NE",
-    "sport": "nfl",
-    "loc": "Week 17",
-    "home": "New England Patriots",
-    "away": "Denver Broncos",
-    "homeCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
-    "awayCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
-    "venue": "Gillette Stadium, Foxborough",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "SCHEDULED",
-    "isTop": true
-  },
-  {
-    "date": "2027-01-03",
-    "time": "",
-    "timeConfirmed": false,
-    "startUtc": null,
-    "id": "espn-nfl-401873158",
-    "title": "KC @ LAC",
-    "sport": "nfl",
-    "loc": "Week 17",
-    "home": "Los Angeles Chargers",
-    "away": "Kansas City Chiefs",
-    "homeCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
-    "awayCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
-    "venue": "SoFi Stadium, Inglewood",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "SCHEDULED",
-    "isTop": false
-  },
-  {
-    "date": "2027-01-03",
-    "time": "",
-    "timeConfirmed": false,
-    "startUtc": null,
-    "id": "espn-nfl-401873159",
-    "title": "LAR @ TB",
-    "sport": "nfl",
-    "loc": "Week 17",
-    "home": "Tampa Bay Buccaneers",
-    "away": "Los Angeles Rams",
-    "homeCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
-    "awayCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
-    "venue": "Raymond James Stadium, Tampa",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "SCHEDULED",
-    "isTop": false
-  },
-  {
-    "date": "2027-01-03",
-    "time": "",
-    "timeConfirmed": false,
-    "startUtc": null,
-    "id": "espn-nfl-401873160",
-    "title": "WSH @ JAX",
-    "sport": "nfl",
-    "loc": "Week 17",
-    "home": "Jacksonville Jaguars",
-    "away": "Washington Commanders",
-    "homeCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
-    "awayCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
-    "venue": "EverBank Stadium, Jacksonville",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "SCHEDULED",
-    "isTop": false
-  },
-  {
-    "date": "2027-01-04",
-    "time": "02:20",
+    "time": "22:25",
     "timeConfirmed": true,
-    "startUtc": "2027-01-04T01:20:00+00:00",
+    "startUtc": "2027-01-03T21:25:00+00:00",
     "id": "espn-nfl-401873170",
     "title": "PHI @ SF",
     "sport": "nfl",
@@ -12766,6 +12747,25 @@ window.calendarData = [
     "awayScore": null,
     "status": "SCHEDULED",
     "isTop": false
+  },
+  {
+    "date": "2027-01-04",
+    "time": "02:20",
+    "timeConfirmed": true,
+    "startUtc": "2027-01-04T01:20:00+00:00",
+    "id": "espn-nfl-401873157",
+    "title": "DEN @ NE",
+    "sport": "nfl",
+    "loc": "Week 17",
+    "home": "New England Patriots",
+    "away": "Denver Broncos",
+    "homeCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
+    "awayCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
+    "venue": "Gillette Stadium, Foxborough",
+    "homeScore": null,
+    "awayScore": null,
+    "status": "SCHEDULED",
+    "isTop": true
   },
   {
     "date": "2027-01-05",
@@ -20414,60 +20414,60 @@ window.standingsData = {
 
 window.calendarMeta = {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-22T15:56:40.402011+00:00",
+  "generatedAt": "2026-12-22T21:32:03.009726+00:00",
   "timezone": "Europe/Rome",
   "footballSeason": "2026/27",
   "sources": {
     "seriea": {
       "status": "ok",
-      "updatedAt": "2026-12-22T15:56:40.402011+00:00"
+      "updatedAt": "2026-12-22T21:32:03.009726+00:00"
     },
     "champions": {
       "status": "ok",
-      "updatedAt": "2026-12-22T15:56:40.402011+00:00"
+      "updatedAt": "2026-12-22T21:32:03.009726+00:00"
     },
     "nfl": {
       "status": "ok",
-      "updatedAt": "2026-12-22T15:56:40.402011+00:00",
+      "updatedAt": "2026-12-22T21:32:03.009726+00:00",
       "season": 2026
     },
     "f1": {
       "status": "ok",
-      "updatedAt": "2026-12-22T15:56:40.402011+00:00"
+      "updatedAt": "2026-12-22T21:32:03.009726+00:00"
     },
     "nazionale": {
       "status": "ok",
-      "updatedAt": "2026-12-22T15:56:40.402011+00:00"
+      "updatedAt": "2026-12-22T21:32:03.009726+00:00"
     },
     "coppa": {
       "status": "ok",
-      "updatedAt": "2026-12-22T15:56:40.402011+00:00"
+      "updatedAt": "2026-12-22T21:32:03.009726+00:00"
     },
     "supercoppa": {
       "status": "ok",
-      "updatedAt": "2026-12-22T15:56:40.402011+00:00"
+      "updatedAt": "2026-12-22T21:32:03.009726+00:00"
     },
     "standings_seriea": {
       "status": "ok",
-      "updatedAt": "2026-12-22T15:56:40.402011+00:00"
+      "updatedAt": "2026-12-22T21:32:03.009726+00:00"
     },
     "standings_champions": {
       "status": "ok",
-      "updatedAt": "2026-12-22T15:56:40.402011+00:00"
+      "updatedAt": "2026-12-22T21:32:03.009726+00:00"
     },
     "standings_f1_drivers": {
       "status": "ok",
-      "updatedAt": "2026-12-22T15:56:40.402011+00:00",
+      "updatedAt": "2026-12-22T21:32:03.009726+00:00",
       "season": 2026
     },
     "standings_f1_constructors": {
       "status": "ok",
-      "updatedAt": "2026-12-22T15:56:40.402011+00:00",
+      "updatedAt": "2026-12-22T21:32:03.009726+00:00",
       "season": 2026
     },
     "standings_nfl": {
       "status": "ok",
-      "updatedAt": "2026-12-22T15:56:40.402011+00:00",
+      "updatedAt": "2026-12-22T21:32:03.009726+00:00",
       "season": 2026
     }
   },
