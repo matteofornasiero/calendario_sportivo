@@ -14227,14 +14227,14 @@ window.calendarData = [
     "time": "15:00",
     "timeConfirmed": true,
     "startUtc": "2027-01-23T14:00:00+00:00",
-    "id": "football-558436",
-    "title": "Genoa - Parma",
+    "id": "football-558432",
+    "title": "Fiorentina - Sassuolo",
     "sport": "seriea",
     "loc": "Giornata 21",
-    "home": "Genoa",
-    "away": "Parma",
-    "homeCrest": "https://crests.football-data.org/107.png",
-    "awayCrest": "https://crests.football-data.org/112.png",
+    "home": "Fiorentina",
+    "away": "Sassuolo",
+    "homeCrest": "https://crests.football-data.org/99.png",
+    "awayCrest": "https://crests.football-data.org/471.png",
     "venue": "",
     "homeScore": null,
     "awayScore": null,
@@ -14345,14 +14345,14 @@ window.calendarData = [
     "time": "12:30",
     "timeConfirmed": true,
     "startUtc": "2027-01-24T11:30:00+00:00",
-    "id": "football-558432",
-    "title": "Fiorentina - Sassuolo",
+    "id": "football-558436",
+    "title": "Genoa - Parma",
     "sport": "seriea",
     "loc": "Giornata 21",
-    "home": "Fiorentina",
-    "away": "Sassuolo",
-    "homeCrest": "https://crests.football-data.org/99.png",
-    "awayCrest": "https://crests.football-data.org/471.png",
+    "home": "Genoa",
+    "away": "Parma",
+    "homeCrest": "https://crests.football-data.org/107.png",
+    "awayCrest": "https://crests.football-data.org/112.png",
     "venue": "",
     "homeScore": null,
     "awayScore": null,
@@ -20414,60 +20414,60 @@ window.standingsData = {
 
 window.calendarMeta = {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-23T11:35:49.522744+00:00",
+  "generatedAt": "2026-12-23T19:05:24.969074+00:00",
   "timezone": "Europe/Rome",
   "footballSeason": "2026/27",
   "sources": {
     "seriea": {
       "status": "ok",
-      "updatedAt": "2026-12-23T11:35:49.522744+00:00"
+      "updatedAt": "2026-12-23T19:05:24.969074+00:00"
     },
     "champions": {
       "status": "ok",
-      "updatedAt": "2026-12-23T11:35:49.522744+00:00"
+      "updatedAt": "2026-12-23T19:05:24.969074+00:00"
     },
     "nfl": {
       "status": "ok",
-      "updatedAt": "2026-12-23T11:35:49.522744+00:00",
+      "updatedAt": "2026-12-23T19:05:24.969074+00:00",
       "season": 2026
     },
     "f1": {
       "status": "ok",
-      "updatedAt": "2026-12-23T11:35:49.522744+00:00"
+      "updatedAt": "2026-12-23T19:05:24.969074+00:00"
     },
     "nazionale": {
       "status": "ok",
-      "updatedAt": "2026-12-23T11:35:49.522744+00:00"
+      "updatedAt": "2026-12-23T19:05:24.969074+00:00"
     },
     "coppa": {
       "status": "ok",
-      "updatedAt": "2026-12-23T11:35:49.522744+00:00"
+      "updatedAt": "2026-12-23T19:05:24.969074+00:00"
     },
     "supercoppa": {
       "status": "ok",
-      "updatedAt": "2026-12-23T11:35:49.522744+00:00"
+      "updatedAt": "2026-12-23T19:05:24.969074+00:00"
     },
     "standings_seriea": {
       "status": "ok",
-      "updatedAt": "2026-12-23T11:35:49.522744+00:00"
+      "updatedAt": "2026-12-23T19:05:24.969074+00:00"
     },
     "standings_champions": {
       "status": "ok",
-      "updatedAt": "2026-12-23T11:35:49.522744+00:00"
+      "updatedAt": "2026-12-23T19:05:24.969074+00:00"
     },
     "standings_f1_drivers": {
       "status": "ok",
-      "updatedAt": "2026-12-23T11:35:49.522744+00:00",
+      "updatedAt": "2026-12-23T19:05:24.969074+00:00",
       "season": 2026
     },
     "standings_f1_constructors": {
       "status": "ok",
-      "updatedAt": "2026-12-23T11:35:49.522744+00:00",
+      "updatedAt": "2026-12-23T19:05:24.969074+00:00",
       "season": 2026
     },
     "standings_nfl": {
       "status": "ok",
-      "updatedAt": "2026-12-23T11:35:49.522744+00:00",
+      "updatedAt": "2026-12-23T19:05:24.969074+00:00",
       "season": 2026
     }
   },
