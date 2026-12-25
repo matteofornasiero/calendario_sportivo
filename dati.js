@@ -11992,9 +11992,9 @@ window.calendarData = [
     "homeCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
     "awayCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
     "venue": "Lincoln Financial Field, Philadelphia",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "SCHEDULED",
+    "homeScore": "13",
+    "awayScore": "17",
+    "status": "FINISHED",
     "isTop": false
   },
   {
@@ -19491,11 +19491,11 @@ window.standingsData = {
         {
           "name": "Houston Texans",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
-          "wins": 5,
+          "wins": 6,
           "losses": 9,
           "ties": 0,
-          "pct": ".357",
-          "diff": 28,
+          "pct": ".400",
+          "diff": 32,
           "seed": 9,
           "div": "AFC South",
           "conf": "AFC",
@@ -19626,10 +19626,10 @@ window.standingsData = {
           "name": "Philadelphia Eagles",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
           "wins": 4,
-          "losses": 10,
+          "losses": 11,
           "ties": 0,
-          "pct": ".286",
-          "diff": -105,
+          "pct": ".267",
+          "diff": -109,
           "seed": 16,
           "div": "NFC East",
           "conf": "NFC",
@@ -19908,11 +19908,11 @@ window.standingsData = {
         {
           "name": "Houston Texans",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
-          "wins": 5,
+          "wins": 6,
           "losses": 9,
           "ties": 0,
-          "pct": ".357",
-          "diff": 28,
+          "pct": ".400",
+          "diff": 32,
           "seed": 9,
           "div": "AFC South",
           "conf": "AFC",
@@ -20210,10 +20210,10 @@ window.standingsData = {
           "name": "Philadelphia Eagles",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
           "wins": 4,
-          "losses": 10,
+          "losses": 11,
           "ties": 0,
-          "pct": ".286",
-          "diff": -105,
+          "pct": ".267",
+          "diff": -109,
           "seed": 16,
           "div": "NFC East",
           "conf": "NFC",
@@ -20414,60 +20414,60 @@ window.standingsData = {
 
 window.calendarMeta = {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-24T23:02:29.065876+00:00",
+  "generatedAt": "2026-12-25T06:21:30.725448+00:00",
   "timezone": "Europe/Rome",
   "footballSeason": "2026/27",
   "sources": {
     "seriea": {
       "status": "ok",
-      "updatedAt": "2026-12-24T23:02:29.065876+00:00"
+      "updatedAt": "2026-12-25T06:21:30.725448+00:00"
     },
     "champions": {
       "status": "ok",
-      "updatedAt": "2026-12-24T23:02:29.065876+00:00"
+      "updatedAt": "2026-12-25T06:21:30.725448+00:00"
     },
     "nfl": {
       "status": "ok",
-      "updatedAt": "2026-12-24T23:02:29.065876+00:00",
+      "updatedAt": "2026-12-25T06:21:30.725448+00:00",
       "season": 2026
     },
     "f1": {
       "status": "ok",
-      "updatedAt": "2026-12-24T23:02:29.065876+00:00"
+      "updatedAt": "2026-12-25T06:21:30.725448+00:00"
     },
     "nazionale": {
       "status": "ok",
-      "updatedAt": "2026-12-24T23:02:29.065876+00:00"
+      "updatedAt": "2026-12-25T06:21:30.725448+00:00"
     },
     "coppa": {
       "status": "ok",
-      "updatedAt": "2026-12-24T23:02:29.065876+00:00"
+      "updatedAt": "2026-12-25T06:21:30.725448+00:00"
     },
     "supercoppa": {
       "status": "ok",
-      "updatedAt": "2026-12-24T23:02:29.065876+00:00"
+      "updatedAt": "2026-12-25T06:21:30.725448+00:00"
     },
     "standings_seriea": {
       "status": "ok",
-      "updatedAt": "2026-12-24T23:02:29.065876+00:00"
+      "updatedAt": "2026-12-25T06:21:30.725448+00:00"
     },
     "standings_champions": {
       "status": "ok",
-      "updatedAt": "2026-12-24T23:02:29.065876+00:00"
+      "updatedAt": "2026-12-25T06:21:30.725448+00:00"
     },
     "standings_f1_drivers": {
       "status": "ok",
-      "updatedAt": "2026-12-24T23:02:29.065876+00:00",
+      "updatedAt": "2026-12-25T06:21:30.725448+00:00",
       "season": 2026
     },
     "standings_f1_constructors": {
       "status": "ok",
-      "updatedAt": "2026-12-24T23:02:29.065876+00:00",
+      "updatedAt": "2026-12-25T06:21:30.725448+00:00",
       "season": 2026
     },
     "standings_nfl": {
       "status": "ok",
-      "updatedAt": "2026-12-24T23:02:29.065876+00:00",
+      "updatedAt": "2026-12-25T06:21:30.725448+00:00",
       "season": 2026
     }
   },
