@@ -12070,7 +12070,7 @@ window.calendarData = [
     "venue": "Lucas Oil Stadium, Indianapolis",
     "homeScore": null,
     "awayScore": null,
-    "status": "SCHEDULED",
+    "status": "IN_PLAY",
     "isTop": false
   },
   {
@@ -20414,60 +20414,60 @@ window.standingsData = {
 
 window.calendarMeta = {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-26T18:55:47.416664+00:00",
+  "generatedAt": "2026-12-26T23:44:34.908585+00:00",
   "timezone": "Europe/Rome",
   "footballSeason": "2026/27",
   "sources": {
     "seriea": {
       "status": "ok",
-      "updatedAt": "2026-12-26T18:55:47.416664+00:00"
+      "updatedAt": "2026-12-26T23:44:34.908585+00:00"
     },
     "champions": {
       "status": "ok",
-      "updatedAt": "2026-12-26T18:55:47.416664+00:00"
+      "updatedAt": "2026-12-26T23:44:34.908585+00:00"
     },
     "nfl": {
       "status": "ok",
-      "updatedAt": "2026-12-26T18:55:47.416664+00:00",
+      "updatedAt": "2026-12-26T23:44:34.908585+00:00",
       "season": 2026
     },
     "f1": {
       "status": "ok",
-      "updatedAt": "2026-12-26T18:55:47.416664+00:00"
+      "updatedAt": "2026-12-26T23:44:34.908585+00:00"
     },
     "nazionale": {
       "status": "ok",
-      "updatedAt": "2026-12-26T18:55:47.416664+00:00"
+      "updatedAt": "2026-12-26T23:44:34.908585+00:00"
     },
     "coppa": {
       "status": "ok",
-      "updatedAt": "2026-12-26T18:55:47.416664+00:00"
+      "updatedAt": "2026-12-26T23:44:34.908585+00:00"
     },
     "supercoppa": {
       "status": "ok",
-      "updatedAt": "2026-12-26T18:55:47.416664+00:00"
+      "updatedAt": "2026-12-26T23:44:34.908585+00:00"
     },
     "standings_seriea": {
       "status": "ok",
-      "updatedAt": "2026-12-26T18:55:47.416664+00:00"
+      "updatedAt": "2026-12-26T23:44:34.908585+00:00"
     },
     "standings_champions": {
       "status": "ok",
-      "updatedAt": "2026-12-26T18:55:47.416664+00:00"
+      "updatedAt": "2026-12-26T23:44:34.908585+00:00"
     },
     "standings_f1_drivers": {
       "status": "ok",
-      "updatedAt": "2026-12-26T18:55:47.416664+00:00",
+      "updatedAt": "2026-12-26T23:44:34.908585+00:00",
       "season": 2026
     },
     "standings_f1_constructors": {
       "status": "ok",
-      "updatedAt": "2026-12-26T18:55:47.416664+00:00",
+      "updatedAt": "2026-12-26T23:44:34.908585+00:00",
       "season": 2026
     },
     "standings_nfl": {
       "status": "ok",
-      "updatedAt": "2026-12-26T18:55:47.416664+00:00",
+      "updatedAt": "2026-12-26T23:44:34.908585+00:00",
       "season": 2026
     }
   },
