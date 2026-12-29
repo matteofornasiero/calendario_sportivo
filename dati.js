@@ -12277,9 +12277,9 @@ window.calendarData = [
     "homeCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
     "awayCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
     "venue": "Ford Field, Detroit",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "IN_PLAY",
+    "homeScore": "17",
+    "awayScore": "10",
+    "status": "FINISHED",
     "isTop": false
   },
   {
@@ -19587,11 +19587,11 @@ window.standingsData = {
           "name": "New York Giants",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
           "wins": 8,
-          "losses": 5,
+          "losses": 6,
           "ties": 1,
-          "pct": ".607",
-          "diff": -14,
-          "seed": 3,
+          "pct": ".567",
+          "diff": -21,
+          "seed": 4,
           "div": "NFC East",
           "conf": "NFC",
           "pos": 1
@@ -19653,11 +19653,11 @@ window.standingsData = {
         {
           "name": "Detroit Lions",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
-          "wins": 11,
+          "wins": 12,
           "losses": 3,
           "ties": 0,
-          "pct": ".786",
-          "diff": 82,
+          "pct": ".800",
+          "diff": 89,
           "seed": 5,
           "div": "NFC North",
           "conf": "NFC",
@@ -19699,7 +19699,7 @@ window.standingsData = {
           "ties": 0,
           "pct": ".600",
           "diff": 42,
-          "seed": 4,
+          "seed": 3,
           "div": "NFC South",
           "conf": "NFC",
           "pos": 1
@@ -20038,19 +20038,6 @@ window.standingsData = {
           "pos": 1
         },
         {
-          "name": "New York Giants",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
-          "wins": 8,
-          "losses": 5,
-          "ties": 1,
-          "pct": ".607",
-          "diff": -14,
-          "seed": 3,
-          "div": "NFC East",
-          "conf": "NFC",
-          "pos": 1
-        },
-        {
           "name": "Carolina Panthers",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png",
           "wins": 9,
@@ -20058,19 +20045,32 @@ window.standingsData = {
           "ties": 0,
           "pct": ".600",
           "diff": 42,
-          "seed": 4,
+          "seed": 3,
           "div": "NFC South",
+          "conf": "NFC",
+          "pos": 1
+        },
+        {
+          "name": "New York Giants",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
+          "wins": 8,
+          "losses": 6,
+          "ties": 1,
+          "pct": ".567",
+          "diff": -21,
+          "seed": 4,
+          "div": "NFC East",
           "conf": "NFC",
           "pos": 1
         },
         {
           "name": "Detroit Lions",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
-          "wins": 11,
+          "wins": 12,
           "losses": 3,
           "ties": 0,
-          "pct": ".786",
-          "diff": 82,
+          "pct": ".800",
+          "diff": 89,
           "seed": 5,
           "div": "NFC North",
           "conf": "NFC",
@@ -20343,19 +20343,6 @@ window.standingsData = {
           "pos": 1
         },
         {
-          "name": "New York Giants",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
-          "wins": 8,
-          "losses": 5,
-          "ties": 1,
-          "pct": ".607",
-          "diff": -14,
-          "seed": 3,
-          "div": "NFC East",
-          "conf": "NFC",
-          "pos": 1
-        },
-        {
           "name": "Carolina Panthers",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png",
           "wins": 9,
@@ -20363,19 +20350,32 @@ window.standingsData = {
           "ties": 0,
           "pct": ".600",
           "diff": 42,
-          "seed": 4,
+          "seed": 3,
           "div": "NFC South",
+          "conf": "NFC",
+          "pos": 1
+        },
+        {
+          "name": "New York Giants",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
+          "wins": 8,
+          "losses": 6,
+          "ties": 1,
+          "pct": ".567",
+          "diff": -21,
+          "seed": 4,
+          "div": "NFC East",
           "conf": "NFC",
           "pos": 1
         },
         {
           "name": "Detroit Lions",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
-          "wins": 11,
+          "wins": 12,
           "losses": 3,
           "ties": 0,
-          "pct": ".786",
-          "diff": 82,
+          "pct": ".800",
+          "diff": 89,
           "seed": 5,
           "div": "NFC North",
           "conf": "NFC",
@@ -20414,60 +20414,60 @@ window.standingsData = {
 
 window.calendarMeta = {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-29T03:01:58.729881+00:00",
+  "generatedAt": "2026-12-29T12:44:16.004502+00:00",
   "timezone": "Europe/Rome",
   "footballSeason": "2026/27",
   "sources": {
     "seriea": {
       "status": "ok",
-      "updatedAt": "2026-12-29T03:01:58.729881+00:00"
+      "updatedAt": "2026-12-29T12:44:16.004502+00:00"
     },
     "champions": {
       "status": "ok",
-      "updatedAt": "2026-12-29T03:01:58.729881+00:00"
+      "updatedAt": "2026-12-29T12:44:16.004502+00:00"
     },
     "nfl": {
       "status": "ok",
-      "updatedAt": "2026-12-29T03:01:58.729881+00:00",
+      "updatedAt": "2026-12-29T12:44:16.004502+00:00",
       "season": 2026
     },
     "f1": {
       "status": "ok",
-      "updatedAt": "2026-12-29T03:01:58.729881+00:00"
+      "updatedAt": "2026-12-29T12:44:16.004502+00:00"
     },
     "nazionale": {
       "status": "ok",
-      "updatedAt": "2026-12-29T03:01:58.729881+00:00"
+      "updatedAt": "2026-12-29T12:44:16.004502+00:00"
     },
     "coppa": {
       "status": "ok",
-      "updatedAt": "2026-12-29T03:01:58.729881+00:00"
+      "updatedAt": "2026-12-29T12:44:16.004502+00:00"
     },
     "supercoppa": {
       "status": "ok",
-      "updatedAt": "2026-12-29T03:01:58.729881+00:00"
+      "updatedAt": "2026-12-29T12:44:16.004502+00:00"
     },
     "standings_seriea": {
       "status": "ok",
-      "updatedAt": "2026-12-29T03:01:58.729881+00:00"
+      "updatedAt": "2026-12-29T12:44:16.004502+00:00"
     },
     "standings_champions": {
       "status": "ok",
-      "updatedAt": "2026-12-29T03:01:58.729881+00:00"
+      "updatedAt": "2026-12-29T12:44:16.004502+00:00"
     },
     "standings_f1_drivers": {
       "status": "ok",
-      "updatedAt": "2026-12-29T03:01:58.729881+00:00",
+      "updatedAt": "2026-12-29T12:44:16.004502+00:00",
       "season": 2026
     },
     "standings_f1_constructors": {
       "status": "ok",
-      "updatedAt": "2026-12-29T03:01:58.729881+00:00",
+      "updatedAt": "2026-12-29T12:44:16.004502+00:00",
       "season": 2026
     },
     "standings_nfl": {
       "status": "ok",
-      "updatedAt": "2026-12-29T03:01:58.729881+00:00",
+      "updatedAt": "2026-12-29T12:44:16.004502+00:00",
       "season": 2026
     }
   },
