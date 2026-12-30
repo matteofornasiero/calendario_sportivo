@@ -18944,8 +18944,8 @@ window.standingsData = {
     },
     {
       "pos": 22,
-      "name": "LASK",
-      "crest": "https://crests.football-data.org/2016.png",
+      "name": "Stuttgart",
+      "crest": "https://crests.football-data.org/10.png",
       "played": 6,
       "won": 2,
       "draw": 1,
@@ -18954,9 +18954,9 @@ window.standingsData = {
       "diff": 0
     },
     {
-      "pos": 23,
-      "name": "Stuttgart",
-      "crest": "https://crests.football-data.org/10.png",
+      "pos": 22,
+      "name": "LASK",
+      "crest": "https://crests.football-data.org/2016.png",
       "played": 6,
       "won": 2,
       "draw": 1,
@@ -18977,17 +18977,6 @@ window.standingsData = {
     },
     {
       "pos": 25,
-      "name": "Napoli",
-      "crest": "https://crests.football-data.org/113.png",
-      "played": 6,
-      "won": 2,
-      "draw": 1,
-      "lost": 3,
-      "points": 7,
-      "diff": -4
-    },
-    {
-      "pos": 26,
       "name": "RB Leipzig",
       "crest": "https://crests.football-data.org/721.png",
       "played": 6,
@@ -18998,7 +18987,18 @@ window.standingsData = {
       "diff": -4
     },
     {
-      "pos": 27,
+      "pos": 25,
+      "name": "Napoli",
+      "crest": "https://crests.football-data.org/113.png",
+      "played": 6,
+      "won": 2,
+      "draw": 1,
+      "lost": 3,
+      "points": 7,
+      "diff": -4
+    },
+    {
+      "pos": 25,
       "name": "Lille",
       "crest": "https://crests.football-data.org/521.png",
       "played": 6,
@@ -20414,63 +20414,62 @@ window.standingsData = {
 
 window.calendarMeta = {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T02:46:02.026518+00:00",
+  "generatedAt": "2026-12-30T11:58:06.116916+00:00",
   "timezone": "Europe/Rome",
   "footballSeason": "2026/27",
   "sources": {
     "seriea": {
       "status": "ok",
-      "updatedAt": "2026-12-30T02:46:02.026518+00:00"
+      "updatedAt": "2026-12-30T11:58:06.116916+00:00"
     },
     "champions": {
       "status": "ok",
-      "updatedAt": "2026-12-30T02:46:02.026518+00:00"
+      "updatedAt": "2026-12-30T11:58:06.116916+00:00"
     },
     "nfl": {
       "status": "ok",
-      "updatedAt": "2026-12-30T02:46:02.026518+00:00",
+      "updatedAt": "2026-12-30T11:58:06.116916+00:00",
       "season": 2026
     },
     "f1": {
       "status": "ok",
-      "updatedAt": "2026-12-30T02:46:02.026518+00:00"
+      "updatedAt": "2026-12-30T11:58:06.116916+00:00"
     },
     "nazionale": {
       "status": "ok",
-      "updatedAt": "2026-12-30T02:46:02.026518+00:00"
+      "updatedAt": "2026-12-30T11:58:06.116916+00:00"
     },
     "coppa": {
       "status": "ok",
-      "updatedAt": "2026-12-30T02:46:02.026518+00:00"
+      "updatedAt": "2026-12-30T11:58:06.116916+00:00"
     },
     "supercoppa": {
       "status": "ok",
-      "updatedAt": "2026-12-30T02:46:02.026518+00:00"
+      "updatedAt": "2026-12-30T11:58:06.116916+00:00"
     },
     "standings_seriea": {
       "status": "ok",
-      "updatedAt": "2026-12-30T02:46:02.026518+00:00"
+      "updatedAt": "2026-12-30T11:58:06.116916+00:00"
     },
     "standings_champions": {
-      "status": "error",
-      "updatedAt": "2026-12-29T21:17:09.821953+00:00",
-      "error": "Classifica calcio non disponibile"
+      "status": "ok",
+      "updatedAt": "2026-12-30T11:58:06.116916+00:00"
     },
     "standings_f1_drivers": {
       "status": "ok",
-      "updatedAt": "2026-12-30T02:46:02.026518+00:00",
+      "updatedAt": "2026-12-30T11:58:06.116916+00:00",
       "season": 2026
     },
     "standings_f1_constructors": {
       "status": "ok",
-      "updatedAt": "2026-12-30T02:46:02.026518+00:00",
+      "updatedAt": "2026-12-30T11:58:06.116916+00:00",
       "season": 2026
     },
     "standings_nfl": {
       "status": "ok",
-      "updatedAt": "2026-12-30T02:46:02.026518+00:00",
+      "updatedAt": "2026-12-30T11:58:06.116916+00:00",
       "season": 2026
     }
   },
-  "partial": true
+  "partial": false
 };
