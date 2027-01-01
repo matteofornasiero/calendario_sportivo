@@ -12296,9 +12296,9 @@ window.calendarData = [
     "homeCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
     "awayCrest": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png",
     "venue": "Paycor Stadium, Cincinnati",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "SCHEDULED",
+    "homeScore": "37",
+    "awayScore": "30",
+    "status": "FINISHED",
     "isTop": false
   },
   {
@@ -19424,11 +19424,11 @@ window.standingsData = {
         {
           "name": "Cincinnati Bengals",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
-          "wins": 10,
+          "wins": 11,
           "losses": 5,
           "ties": 0,
-          "pct": ".667",
-          "diff": 79,
+          "pct": ".688",
+          "diff": 86,
           "seed": 4,
           "div": "AFC North",
           "conf": "AFC",
@@ -19464,10 +19464,10 @@ window.standingsData = {
           "name": "Baltimore Ravens",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png",
           "wins": 5,
-          "losses": 9,
+          "losses": 10,
           "ties": 1,
-          "pct": ".367",
-          "diff": -53,
+          "pct": ".344",
+          "diff": -60,
           "seed": 12,
           "div": "AFC North",
           "conf": "AFC",
@@ -19843,11 +19843,11 @@ window.standingsData = {
         {
           "name": "Cincinnati Bengals",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
-          "wins": 10,
+          "wins": 11,
           "losses": 5,
           "ties": 0,
-          "pct": ".667",
-          "diff": 79,
+          "pct": ".688",
+          "diff": 86,
           "seed": 4,
           "div": "AFC North",
           "conf": "AFC",
@@ -19948,10 +19948,10 @@ window.standingsData = {
           "name": "Baltimore Ravens",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png",
           "wins": 5,
-          "losses": 9,
+          "losses": 10,
           "ties": 1,
-          "pct": ".367",
-          "diff": -53,
+          "pct": ".344",
+          "diff": -60,
           "seed": 12,
           "div": "AFC North",
           "conf": "AFC",
@@ -20265,11 +20265,11 @@ window.standingsData = {
         {
           "name": "Cincinnati Bengals",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
-          "wins": 10,
+          "wins": 11,
           "losses": 5,
           "ties": 0,
-          "pct": ".667",
-          "diff": 79,
+          "pct": ".688",
+          "diff": 86,
           "seed": 4,
           "div": "AFC North",
           "conf": "AFC",
@@ -20414,21 +20414,21 @@ window.standingsData = {
 
 window.calendarMeta = {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T23:42:04.632598+00:00",
+  "generatedAt": "2027-01-01T07:09:38.593626+00:00",
   "timezone": "Europe/Rome",
   "footballSeason": "2026/27",
   "sources": {
     "seriea": {
       "status": "ok",
-      "updatedAt": "2026-12-31T23:42:04.632598+00:00"
+      "updatedAt": "2027-01-01T07:09:38.593626+00:00"
     },
     "champions": {
       "status": "ok",
-      "updatedAt": "2026-12-31T23:42:04.632598+00:00"
+      "updatedAt": "2027-01-01T07:09:38.593626+00:00"
     },
     "nfl": {
       "status": "ok",
-      "updatedAt": "2026-12-31T23:42:04.632598+00:00",
+      "updatedAt": "2027-01-01T07:09:38.593626+00:00",
       "season": 2026
     },
     "f1": {
@@ -20438,39 +20438,39 @@ window.calendarMeta = {
     },
     "nazionale": {
       "status": "ok",
-      "updatedAt": "2026-12-31T23:42:04.632598+00:00"
+      "updatedAt": "2027-01-01T07:09:38.593626+00:00"
     },
     "coppa": {
       "status": "ok",
-      "updatedAt": "2026-12-31T23:42:04.632598+00:00"
+      "updatedAt": "2027-01-01T07:09:38.593626+00:00"
     },
     "supercoppa": {
       "status": "ok",
-      "updatedAt": "2026-12-31T23:42:04.632598+00:00"
+      "updatedAt": "2027-01-01T07:09:38.593626+00:00"
     },
     "standings_seriea": {
       "status": "ok",
-      "updatedAt": "2026-12-31T23:42:04.632598+00:00"
+      "updatedAt": "2027-01-01T07:09:38.593626+00:00"
     },
     "standings_champions": {
       "status": "ok",
-      "updatedAt": "2026-12-31T23:42:04.632598+00:00"
+      "updatedAt": "2027-01-01T07:09:38.593626+00:00"
     },
     "standings_f1_drivers": {
       "status": "ok",
-      "updatedAt": "2026-12-31T23:42:04.632598+00:00",
+      "updatedAt": "2027-01-01T07:09:38.593626+00:00",
       "season": 2026,
       "note": "Ultima classifica disponibile: 2026"
     },
     "standings_f1_constructors": {
       "status": "ok",
-      "updatedAt": "2026-12-31T23:42:04.632598+00:00",
+      "updatedAt": "2027-01-01T07:09:38.593626+00:00",
       "season": 2026,
       "note": "Ultima classifica disponibile: 2026"
     },
     "standings_nfl": {
       "status": "ok",
-      "updatedAt": "2026-12-31T23:42:04.632598+00:00",
+      "updatedAt": "2027-01-01T07:09:38.593626+00:00",
       "season": 2026
     }
   },
