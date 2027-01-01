@@ -20414,21 +20414,21 @@ window.standingsData = {
 
 window.calendarMeta = {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-01T07:09:38.593626+00:00",
+  "generatedAt": "2027-01-01T16:47:00.058989+00:00",
   "timezone": "Europe/Rome",
   "footballSeason": "2026/27",
   "sources": {
     "seriea": {
       "status": "ok",
-      "updatedAt": "2027-01-01T07:09:38.593626+00:00"
+      "updatedAt": "2027-01-01T16:47:00.058989+00:00"
     },
     "champions": {
       "status": "ok",
-      "updatedAt": "2027-01-01T07:09:38.593626+00:00"
+      "updatedAt": "2027-01-01T16:47:00.058989+00:00"
     },
     "nfl": {
       "status": "ok",
-      "updatedAt": "2027-01-01T07:09:38.593626+00:00",
+      "updatedAt": "2027-01-01T16:47:00.058989+00:00",
       "season": 2026
     },
     "f1": {
@@ -20438,39 +20438,39 @@ window.calendarMeta = {
     },
     "nazionale": {
       "status": "ok",
-      "updatedAt": "2027-01-01T07:09:38.593626+00:00"
+      "updatedAt": "2027-01-01T16:47:00.058989+00:00"
     },
     "coppa": {
       "status": "ok",
-      "updatedAt": "2027-01-01T07:09:38.593626+00:00"
+      "updatedAt": "2027-01-01T16:47:00.058989+00:00"
     },
     "supercoppa": {
       "status": "ok",
-      "updatedAt": "2027-01-01T07:09:38.593626+00:00"
+      "updatedAt": "2027-01-01T16:47:00.058989+00:00"
     },
     "standings_seriea": {
       "status": "ok",
-      "updatedAt": "2027-01-01T07:09:38.593626+00:00"
+      "updatedAt": "2027-01-01T16:47:00.058989+00:00"
     },
     "standings_champions": {
       "status": "ok",
-      "updatedAt": "2027-01-01T07:09:38.593626+00:00"
+      "updatedAt": "2027-01-01T16:47:00.058989+00:00"
     },
     "standings_f1_drivers": {
       "status": "ok",
-      "updatedAt": "2027-01-01T07:09:38.593626+00:00",
+      "updatedAt": "2027-01-01T16:47:00.058989+00:00",
       "season": 2026,
       "note": "Ultima classifica disponibile: 2026"
     },
     "standings_f1_constructors": {
       "status": "ok",
-      "updatedAt": "2027-01-01T07:09:38.593626+00:00",
+      "updatedAt": "2027-01-01T16:47:00.058989+00:00",
       "season": 2026,
       "note": "Ultima classifica disponibile: 2026"
     },
     "standings_nfl": {
       "status": "ok",
-      "updatedAt": "2027-01-01T07:09:38.593626+00:00",
+      "updatedAt": "2027-01-01T16:47:00.058989+00:00",
       "season": 2026
     }
   },
